@@ -1,0 +1,805 @@
+genre_name,assosciates_genres,vals
+Art Rock,"Experimental Rock,Electronic,Progressive Rock,Alternative Rock,New Wave,Post-Rock,Chamber Pop,Neo-Psychedelia,Glam Rock,Post-Punk,Art Pop,Psychedelic Rock,Singer-Songwriter,Comedy Rock,Pop Rock,Proto-Punk,Dream Pop,Folk Rock,Rock Opera","6,1,11,6,3,1,1,4,4,2,1,1,2,1,5,1,1,1,1"
+Experimental Rock,"Art Rock,Electronic,Electronic,Krautrock,Psychedelic Rock,Singer-Songwriter,Post-Rock,Post-Punk,Math Rock,Noise Rock,Noise Rock,Glam Rock,Progressive Rock,Art Rock,Art Punk,Post-Punk,Alternative Rock,No Wave,Totalism,Art Punk,Jazz-Rock,Alternative Rock,Midwest Emo,Noise Pop,Neo-Psychedelia,Art Pop,Post-Industrial,Ambient Pop,Psychedelic Rock,Neo-Psychedelia,Indie Rock,Dark Cabaret,Blues Rock,Industrial Rock,Industrial,Comedy Rock,Progressive Pop,Avant-Garde Metal,Post-Metal,Avant-Prog,Space Rock Revival,Canterbury Scene,Jazz-Rock,Sound Collage,Musiqueconcrète,Progressive Folk,Zolo,Synth Punk,Drone Metal,Lo-Fi/Slacker Rock,Noise Pop,Rock Opera,Dark Cabaret,Noisecore,Synth Punk,Post-Industrial,Chamber Folk,Math Rock,Funk Rock,Funk Metal,Funk Rock","6,2,2,3,2,7,9,2,3,2,9,1,4,7,2,8,1,1,1,5,2,3,1,1,4,3,1,1,2,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+Electronic,"Art Rock,Experimental Rock,Art Pop,Disco,Synthpop,Ambient,Alternative R&B,Post-Industrial,Experimental,Experimental,Post-Industrial,Neo-Psychedelia,Psychedelic Rock,Industrial Rock,Ambient Pop,Ambient Pop,Alternative Dance,Ethereal Wave,Chillwave,Minimalism,Progressive Electronic,Art Pop,Nu Jazz,IDM,Film Score,Dream Pop,Synthpop,Alternative R&B,Downtempo,Krautrock,Alternative Rock,Drone,Noise,Ambient,Dark Ambient,Post-Minimalism,Psychedelic Soul,Psychedelic Rock,Video Game Music","1,2,11,1,3,9,1,2,3,1,4,1,1,2,3,5,1,1,1,1,3,2,1,2,2,1,1,1,1,3,1,1,1,1,1,1,1,1,1"
+Progressive Rock,"Art Rock,Symphonic Prog,Alternative Metal,Progressive Metal,New Wave,Psychedelic Rock,Experimental,Canterbury Scene,Jazz-Rock,Hard Rock,Progressive Metal,Folk Rock,Alternative Rock,Rock Opera,Pop Rock,Progressive Pop,Pop Rock,Electro House,Avant-Prog,Jazz-Rock,Rock Opera,Progressive Electronic","11,9,1,2,2,3,1,2,1,10,2,2,3,2,1,1,1,1,1,1,1,1"
+Shoegaze,"Noise Pop,Dream Pop,Emo,Post-Metal,Blackgaze,Alternative Rock,Post-Rock,Space Rock Revival,Trip Hop,Neo-Psychedelia,Alternative Metal,Space Rock,Ambient,Indie Rock,Drone Metal","3,3,2,5,2,3,1,3,1,1,1,1,1,1,1"
+Noise Pop,"Shoegaze,Indie Rock,Art Pop,Neo-Psychedelia,Space Rock Revival,Synthpop,Twee Pop,Indie Pop,J-Rock,Emo,Indietronica,Glitch Pop,Lo-Fi/Slacker Rock,Alternative Rock,Lo-Fi/Slacker Rock,Experimental Rock","3,7,2,3,1,1,1,1,1,1,1,1,1,1,2,1"
+Pop Rap,"Hip Hop,Experimental Hip Hop,Neo-Psychedelia,West Coast Hip Hop,Contemporary R&B,Alternative R&B,Trap,Art Pop,Alt-Pop,Electropop,Pop,East Coast Hip Hop,Ambient Pop,Political Hip Hop,Emo Rap,Dance-Pop,Conscious Hip Hop,Southern Hip Hop","2,2,1,6,7,6,8,1,1,2,1,2,1,1,1,1,1,1"
+Hip Hop,Pop Rap,2
+Alternative Rock,"Art Rock,Grunge,Power Pop,Noise Rock,Indie Rock,Stoner Rock,Singer-Songwriter,Hard Rock,Britpop,Garage Rock Revival,Pop Punk,Pop Rock,Indie Rock,Lo-Fi/Slacker Rock,Funk Rock,Jangle Pop,Rock Opera,Folk Punk,Acoustic Rock,Post-Punk,New Wave,Industrial Rock,Art Rock,Alternative Metal,Psychedelic Rock,Neo-Psychedelia,Experimental Rock,Emo,Blues Rock,Garage Rock Revival,Emo,Pop Rock,Post-Hardcore,Cowpunk,Singer-Songwriter,Folk Rock,Shoegaze,Noise Pop,Jazz-Rock,Indie Pop,Synthpop,Alt-Country,Pop Punk,Emo-Pop,Power Pop,Hard Rock,Experimental Rock,Noise Rock,Post-Rock,Psychedelic Pop,J-Rock,Post-Hardcore,Punk Rock,Midwest Emo,Neo-Psychedelia,Art Pop,Rap Rock,Progressive Rock,Emo-Pop,Electropop,Electronic,Ska Punk,Piano Rock,Post-Grunge,Grunge,Funk Metal,Funk Metal,Alternative Metal,Alternative Dance,Gothic Metal","6,9,11,10,9,2,3,3,3,4,5,18,5,4,8,4,1,1,1,5,1,3,4,7,1,5,3,1,2,1,1,2,3,2,1,1,3,3,3,4,1,1,1,1,1,3,3,3,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,2,1,1,1,1,1,1"
+Progressive Rock,"Art Rock,Psychedelic Rock,Post-Hardcore,Symphonic Prog,Hard Rock,Experimental Rock,Rock Opera,New Age,Celtic New Age,Progressive Metal,Folk Rock,Art Punk,Zolo,Alternative Rock,Emo-Pop,Heavy Psych,Film Score","14,3,1,13,8,4,1,1,1,4,1,2,2,1,1,1,1"
+Art Rock,"Progressive Rock,Rock Opera,Alternative Rock,Art Pop,Chamber Pop,Pop Rock,Glam Rock,Art Punk,Post-Rock,Glam Rock,Space Rock Revival,Neo-Psychedelia,Hard Rock,Proto-Punk,Singer-Songwriter,Experimental Rock,Neo-Psychedelia,Industrial Rock,Alternative Rock,Indie Rock,Singer-Songwriter,Experimental Rock,Canterbury Scene,Psychedelic Pop,Jazz-Rock,Indie Pop,Progressive Pop,Baroque Pop,Symphonic Prog,Psychedelic Rock,Psychedelic Soul,Power Pop,Indie Rock,Britpop,New Wave,Blues Rock,Downtempo,Chamber Pop,Symphonic Rock,Glam Punk,Art Pop,Art Punk,Punk Blues,Pop Rock,Post-Industrial","14,1,10,6,1,5,2,1,4,4,1,1,1,1,2,7,6,1,4,9,6,5,2,1,2,1,5,1,1,1,1,1,4,1,1,1,1,1,2,1,2,1,1,1,1"
+Indie Folk,"Indie Rock,Psychedelic Folk,Lo-Fi/Slacker Rock,Singer-Songwriter,Chamber Folk,Art Pop,Contemporary Folk,Chamber Pop,Folk Rock,Americana,Country Rock,Folk Pop","2,1,1,15,1,1,5,1,2,2,1,1"
+Indie Rock,"Indie Folk,Alternative Rock,Garage Rock Revival,Lo-Fi/Slacker Rock,Noise Rock,Alternative Rock,Lo-Fi/Slacker Rock,Emo,Indie Pop,Neo-Psychedelia,Post-Punk Revival,Post-Hardcore,Alternative Dance,Art Pop,Dream Pop,Power Pop,Pop Punk,Heartland Rock,Neo-Psychedelia,Indie Pop,Singer-Songwriter,Emo,Alt-Country,Singer-Songwriter,Progressive Pop,Post-Punk,Indietronica,Art Rock,Experimental Rock,Alternative Dance,Pop Punk,Power Pop,New Rave,Dance-Punk,Math Rock,Math Rock,Noise Rock,Jangle Pop,Chamber Pop,Indie Surf,Psychedelic Pop,Psychedelic Rock,Garage Rock,Noise Pop,Shoegaze,Emo-Pop,Shoegaze,New Rave,Britpop,Riot Grrrl,Electropop,Bedroom Pop,Folk Rock,Experimental Rock","2,12,6,4,4,5,4,2,7,3,10,6,2,3,6,4,1,2,1,2,5,1,2,3,2,3,4,4,1,3,2,1,1,2,1,1,1,1,2,1,1,1,1,5,2,1,1,2,1,1,1,1,2,1"
+Alternative Rock,"Indie Rock,Art Rock,Power Pop,Noise Rock,Pop Rock,Neo-Psychedelia,Post-Punk,Experimental Rock,Singer-Songwriter,Post-Grunge,Stoner Rock,Jangle Pop,Lo-Fi/Slacker Rock,Garage Rock Revival,Blues Rock,Funk Rock,Trip Hop,Downtempo,Hard Rock,Gothic Rock,Synthpop,Art Pop,Acoustic Rock,Indie Pop,Third Wave Ska,Ska Punk,Grunge,Britpop,Emo,Midwest Emo,Dream Pop,Progressive Rock,Alternative Dance,Baggy/Madchester,Southern Rock,Post-Hardcore,Emo-Pop,J-Rock,Alternative Metal,Noise Pop,Shoegaze,Industrial Rock","12,10,5,1,19,2,2,1,8,7,1,3,4,3,1,1,1,1,4,1,1,1,1,1,2,1,2,2,2,1,1,3,1,1,1,3,1,1,2,1,1,2"
+Conscious Hip Hop,"West Coast Hip Hop,Jazz Rap,East Coast Hip Hop,Boom Bap,Abstract Hip Hop,Southern Hip Hop","2,6,4,3,2,1"
+West Coast Hip Hop,"Conscious Hip Hop,Jazz Rap,Jazz Rap,Conscious Hip Hop,Pop Rap,Abstract Hip Hop,Experimental Hip Hop,Hardcore Hip Hop,Hardcore Hip Hop,G-Funk,Gangsta Rap,Gangsta Rap,Industrial Hip Hop,Experimental Hip Hop,Instrumental Hip Hop,Trap,Film Soundtrack,Mobb Music,Alternative R&B,Pop Rap,Ratchet Music","2,3,1,1,6,4,1,1,3,2,2,5,1,1,1,4,1,1,1,1,1"
+Jazz Rap,"Conscious Hip Hop,West Coast Hip Hop,East Coast Hip Hop,Boom Bap,East Coast Hip Hop,West Coast Hip Hop,Abstract Hip Hop,Experimental Hip Hop,Instrumental Hip Hop,Conscious Hip Hop,Abstract Hip Hop,Neo-Soul,Southern Hip Hop","6,3,8,7,2,5,1,1,2,7,4,1,1"
+Pop Rock,"Psychedelic Pop,Rock,Glam Rock,Art Rock,Soft Rock,Film Soundtrack,Synth Funk,Alternative Rock,Singer-Songwriter,Folk Rock,Post-Punk Revival,Art Pop,New Wave,Dance-Pop,Heartland Rock,Baroque Pop,Progressive Pop,Country Rock,Sunshine Pop,Mod,Hard Rock,Symphonic Rock,Piano Rock,Pop Punk,Alt-Pop,Pop Soul,Rock Opera,Synthpop,Electropop,Vocal Surf,Britpop,Progressive Rock,Alternative Dance,Pop,Mashup,Psychedelic Rock,Latin Rock,Post-Grunge,Power Pop","3,4,1,5,4,1,1,18,16,2,1,2,6,2,4,5,6,1,3,1,1,1,2,1,4,1,1,3,4,1,1,1,1,2,1,1,1,1,1"
+Psychedelic Pop,"Pop Rock,Neo-Psychedelia,Indietronica,Synthpop,Psychedelic Rock,Psychedelic Folk,Baroque Pop,Indie Pop,Art Rock,Film Soundtrack,Film Score,Progressive Pop,Hypnagogic Pop,Electropop,Experimental,Sound Collage,Indie Rock,Bedroom Pop,Art Pop,Lo-Fi/Slacker Rock,Folktronica","5,15,4,2,1,2,3,6,1,1,1,4,2,1,1,1,1,1,1,1,1"
+Pop Rock,"Psychedelic Pop,Glam Rock,Merseybeat,Alternative Rock,Singer-Songwriter,Jazz-Rock,Yacht Rock,Blue-Eyed Soul,Pop Soul,New Wave,Synthpop,New Wave,Contemporary R&B,Funk Rock,Film Soundtrack,Film Score,Neo-Psychedelia,Freakbeat,Mod,Power Pop,Chamber Pop,Indie Rock,Art Pop,Art Pop,Piano Rock,Power Pop,Alternative Rock,Alternative Dance,Hard Rock,Pop Punk,Emo-Pop,Sophisti-Pop,Pop,Singer-Songwriter,Folk Rock,Psychedelic Pop,Alt-Country,Garage Rock Revival,Rock Opera,Post-Punk,Symphonic Rock,Progressive Pop,Art Rock,Psychedelic Soul,Indie Pop,Film Soundtrack,Psychedelic Soul,Third Wave Ska,Alt-Pop,Dream Pop,Progressive Pop,Country Pop,Folk Rock,Roots Rock,Dance-Pop,Electropop,Country Rock,Glam Rock,Rock & Roll,Garage Rock,Heartland Rock,Vocal Surf,Surf Rock,Sunshine Pop,Soundtracks,Progressive Rock,Piano Rock,Beat Music,Rock & Roll,Post-Grunge,Hard Rock,AOR,Funk,Contemporary R&B,Rock,Film Score,Art Rock,Britpop,Garage Rock,Electropop,Chamber Pop","5,4,4,19,7,2,2,1,1,16,2,1,1,1,1,1,2,1,2,2,1,1,4,3,6,3,2,2,2,5,1,2,1,5,3,1,2,1,1,1,2,1,5,1,4,1,1,1,1,1,3,2,1,3,2,1,1,2,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+Grunge,"Alternative Rock,Hard Rock,Alternative Metal","9,4,6"
+Psychedelic Pop,"Pop Rock,Psychedelic Rock,Neo-Psychedelia,Synthpop,Neo-Psychedelia,Indietronica,Indie Pop,Synthpop,Jangle Pop,Bedroom Pop,Folktronica,Psychedelic Folk,Hypnagogic Pop,Art Pop,Boogie Rock,Folk Rock,Pop Rock,Alternative Rock,Singer-Songwriter,Tropicália,Sunshine Pop,Avant-Folk,Progressive Pop,Baroque Pop,Art Pop,Progressive Pop,Indietronica,Mod,MPB,Canterbury Scene,Psychedelic Rock,Indie Pop,Twee Pop,Dream Pop","3,7,11,1,3,1,1,1,1,1,1,3,3,2,1,1,1,1,1,2,1,1,2,1,2,1,1,1,1,1,1,1,1,1"
+West Coast Hip Hop,"Conscious Hip Hop,Hardcore Hip Hop,Experimental Hip Hop,Electronic Dance Music,Abstract Hip Hop,Pop Rap,Jazz Rap,Gangsta Rap,G-Funk,Horrorcore,Boom Bap,Trap,Neo-Soul,Funk,Political Hip Hop,Cloud Rap","11,7,3,1,2,2,5,13,1,1,5,3,1,1,5,1"
+Conscious Hip Hop,"West Coast Hip Hop,Jazz Rap,East Coast Hip Hop,West Coast Hip Hop,Southern Hip Hop,UKHip Hop,Political Hip Hop,Hardcore Hip Hop,East Coast Hip Hop,Abstract Hip Hop,Experimental Hip Hop,Gangsta Rap,Political Hip Hop,Industrial Hip Hop,Abstract Hip Hop,Boom Bap,Jazz Rap,Dirty South,Pop Rap,Hardcore Hip Hop,Cloud Rap","11,6,8,1,6,3,3,5,18,7,3,3,3,1,2,7,7,1,1,1,1"
+Glam Rock,"Pop Rock,Art Rock,Hard Rock,Art Pop,Proto-Punk,Glam Punk,Rock","4,4,1,2,1,1,2"
+Post-Punk,"Shoegaze,Gothic Rock,Post-Hardcore,New Wave,Alternative Rock,Art Punk,Experimental Rock,Punk Rock,Indie Rock,Minimal Wave,Indie Pop,Noise Rock,Post-Industrial,Punk Blues,Blackgaze,Garage Punk","4,5,3,4,5,25,8,1,3,1,2,4,2,1,1,1"
+Experimental Hip Hop,"Industrial Hip Hop,Hardcore Hip Hop,Glitch Hop,Abstract Hip Hop,West Coast Hip Hop,Experimental,Noise Rock,Instrumental Hip Hop,East Coast Hip Hop,Pop Rap,Southern Hip Hop","3,4,3,9,1,1,1,2,2,1,1"
+Industrial Hip Hop,"Experimental Hip Hop,Hardcore Hip Hop,Experimental Hip Hop,Abstract Hip Hop,Glitch Hop,Noise Rock,Horrorcore","3,1,2,2,1,1,1"
+Industrial Hip Hop,"Hardcore Hip Hop,Experimental Hip Hop,Abstract Hip Hop,Glitch Hop,Deconstructed Club,Horrorcore,West Coast Hip Hop,Conscious Hip Hop,UKHip Hop,Electropop,Political Hip Hop","1,6,5,1,1,3,1,1,1,1,1"
+Hardcore Hip Hop,"Industrial Hip Hop,Experimental Hip Hop,East Coast Hip Hop,Boom Bap,Experimental Hip Hop,West Coast Hip Hop,West Coast Hip Hop,Electronic Dance Music,Political Hip Hop,East Coast Hip Hop,Conscious Hip Hop,Horrorcore,Abstract Hip Hop,Southern Hip Hop,Abstract Hip Hop,Trap,Gangsta Rap,Political Hip Hop,Drumless,Gangsta Rap,Southern Hip Hop,Jazz Rap,Mid-School Hip Hop,Cloud Rap,Dirty South","1,2,32,15,4,7,1,1,2,5,5,1,3,2,2,1,5,1,1,1,1,1,2,1,1"
+Experimental Hip Hop,"Industrial Hip Hop,Hardcore Hip Hop,Pop Rap,Neo-Psychedelia,Instrumental Hip Hop,Plunderphonics,Hardcore Hip Hop,Abstract Hip Hop,Industrial Hip Hop,Abstract Hip Hop,Christian Hip Hop,Glitch Hop,Deconstructed Club,Trap,Southern Hip Hop,Rage,Glitch Hop,West Coast Hip Hop,Electronic Dance Music,Horrorcore,West Coast Hip Hop,East Coast Hip Hop,Conscious Hip Hop,Jazz Rap,Sound Collage,Deconstructed Club,East Coast Hip Hop,Drumless,Psychedelia,UKHip Hop,Electropop,Rap Rock,Nu Metal,Southern Hip Hop,Cloud Rap,Gangsta Rap,Art Pop,Pop Rap","6,2,2,1,3,2,1,11,2,11,1,3,1,2,1,1,2,3,1,1,1,9,3,1,1,1,4,1,1,1,1,1,1,1,1,2,1,1"
+Abstract Hip Hop,"Experimental Hip Hop,West Coast Hip Hop,East Coast Hip Hop,Conscious Hip Hop,Hardcore Hip Hop,Cloud Rap,Jazz Rap,Drumless","11,4,22,7,2,1,4,1"
+Indie Rock,"Chamber Pop,Alternative Rock,Garage Rock Revival,Post-Punk Revival,Noise Pop,Art Rock,Art Punk,Midwest Emo,Neo-Psychedelia,Indie Pop,Pop Rock,Singer-Songwriter,Lo-Fi/Slacker Rock,Emo,Post-Hardcore,Punk Rock,Folk Punk,Indie Folk,Surf Punk,Indie Surf,Post-Punk,Garage Punk,Noise Rock,Dream Pop,Shoegaze,Power Pop,Folk Pop,Alternative Dance,Dance-Punk,Math Rock,Glam Rock,Southern Rock,Heartland Rock,Pub Rock,New Rave","3,9,3,7,7,9,2,2,3,8,1,6,7,2,3,1,2,3,1,2,2,1,2,2,2,1,1,2,1,1,1,1,1,1,1"
+Chamber Pop,"Indie Rock,Art Pop,Art Rock,Art Rock,Post-Rock,Alt-Pop,Indie Pop,Twee Pop,Indie Pop,Singer-Songwriter,Piano Rock,Indie Folk,Jazz Pop,Anti-Folk,Indie Folk,MPB,Glam Rock,Pop Rock","3,4,1,1,1,1,3,3,4,6,1,1,2,1,1,1,1,1"
+Rock Opera,"Art Rock,Hard Rock,Pop Rock,Comedy Rock,Experimental Rock,Progressive Rock,Progressive Metal","1,1,1,1,1,1,1"
+New Wave,"Post-Punk,Punk Rock,Art Punk,Synth Funk,Pop Rock,Power Pop,Pub Rock,Alternative Dance,Art Pop,Synthpop","9,2,4,1,16,2,1,1,1,1"
+Post-Punk,"New Wave,Gothic Rock,Post-Rock,Experimental Rock,Synthpop,New Wave,Noise Pop,Art Punk,Alternative Rock,Experimental Rock,Art Punk,Gothic Rock,Art Rock,Neo-Psychedelia,Ethereal Wave,Dream Pop,Post-Hardcore,Punk Blues,Singer-Songwriter,Folk Rock,Ethereal Wave,Neo-Psychedelia,Jangle Pop,Pop Rock,Coldwave,Industrial,Noise Rock,Indie Rock,Post-Punk Revival,Punk Rock,Mod Revival,Dream Pop,Indie Surf,Darkwave,Industrial,Indie Pop","9,12,1,2,1,2,1,4,2,5,1,2,2,1,1,1,2,5,2,1,1,1,1,1,1,1,2,2,1,1,1,1,2,1,1,1"
+Chipmunk Soul,Pop Rap,1
+Pop Rap,"Chipmunk Soul,Hip Hop,Trap,Southern Hip Hop,West Coast Hip Hop,Southern Hip Hop,Neo-Soul,Cloud Rap,Trap,Pop Soul,Indie Pop,Electropop,Alt-Pop,Alternative R&B,Emo Rap,East Coast Hip Hop,Experimental Hip Hop,East Coast Hip Hop,Gangsta Rap,K-Pop,West Coast Hip Hop,Art Pop,Experimental Hip Hop,Emo Rap","1,4,12,4,2,3,1,1,5,1,1,1,1,3,1,3,1,2,1,1,1,1,1,1"
+Baroque Pop,"Art Pop,Singer-Songwriter,Art Rock,Progressive Pop,Symphonic Prog,Psychedelic Pop,Psychedelic Folk,Country Pop","4,3,1,2,1,1,1,1"
+Heavy Metal,"Hard Rock,NWOBHM,Progressive Metal,USPower Metal,Thrash Metal,Glam Metal,Rock Opera","24,1,2,4,1,2,1"
+Hard Rock,"Heavy Metal,Grunge,Alternative Rock,Proto-Punk,Garage Rock,Progressive Rock,Glam Rock,Rock Opera,Pop Rock,Alternative Rock,Post-Grunge,Acoustic Rock,Comedy Rock,Folk Rock,Alternative Metal,Heavy Psych,Glam Metal,Post-Grunge,Progressive Metal,Alternative Metal,Blues Rock,Pop Rock,Southern Rock,Blues Rock,Garage Rock Revival,Glam Metal,Garage Rock,Proto-Punk,Rock & Roll","24,4,3,2,2,8,1,1,1,4,1,2,1,1,1,1,2,3,1,2,1,1,1,1,1,1,1,1,1"
+Rock,"Pop Rock,Blues Rock,Roots Rock,Glam Rock,Hard Rock","4,4,1,2,1"
+Jangle Pop,"Indie Pop,Alternative Rock,Psychedelic Pop,Bedroom Pop,Neo-Psychedelia,Dream Pop,Indie Surf,New Wave","9,4,1,2,1,1,1,1"
+Indie Pop,"Jangle Pop,Dream Pop,Chamber Pop,Twee Pop,Indietronica,Synthpop,Neo-Psychedelia,Psychedelic Pop,Twee Pop,Singer-Songwriter,Indie Rock,Psychedelic Pop,Indietronica,Chamber Pop,Art Pop,Art Rock,Folk Pop,Jangle Pop,Indie Rock,Progressive Pop,Slowcore,Dream Pop,Post-Punk,Minimal Wave,Folk Rock,Indie Folk,Noise Pop,Soft Rock,Neo-Psychedelia,Alternative Rock,Krautrock,Power Pop,Singer-Songwriter,Bedroom Pop,Indie Surf,Midwest Emo,Hyperpop,Power Pop,Progressive Pop,Folk Pop,Art Pop","9,10,5,2,5,2,5,1,9,8,8,6,2,4,6,1,1,1,2,2,1,1,2,1,2,5,1,1,2,1,1,3,2,2,2,1,1,1,2,1,1"
+Post-Rock,"Post-Hardcore,Math Rock,Experimental Rock,Post-Punk,Art Rock,Modern Classical,Drone,Ambient,Shoegaze,Christian Rock,Chamber Folk,Post-Metal","1,2,9,1,4,2,1,1,1,1,3,1"
+Hard Rock,"Blues Rock,Folk Rock,Art Rock,Heavy Metal,Glam Rock,Post-Grunge,AOR,Pop Rock,Progressive Rock,Alternative Rock,Glam Metal,Power Pop,Southern Rock,Rock,Grunge,Funk Metal,NWOBHM","8,1,1,18,13,3,2,2,10,3,2,1,1,1,1,1,1"
+Neo-Soul,"Psychedelic Soul,Contemporary R&B,East Coast Hip Hop,Funk,Singer-Songwriter,Jazz Rap,Alternative R&B,Funktronica,Nu Jazz","2,4,1,1,1,1,2,1,1"
+Psychedelic Soul,"Neo-Soul,Funk,Film Soundtrack,Pop Rock,Art Pop,New Orleans R&B,Psychedelic Rock,Soul","2,3,1,1,1,1,1,1"
+Post-Hardcore,"Post-Rock,Math Rock,Progressive Rock,Post-Punk,Noise Rock,Art Punk,Emo-Pop,Pop Punk,Indie Rock,Metalcore,J-Rock,Alternative Rock,Emo,Alternative Metal,Alternative Rock,Screamo,Post-Rock,Emo,Math Rock","1,3,1,3,11,2,1,1,3,2,1,1,2,1,3,3,1,1,1"
+Math Rock,"Post-Rock,Post-Hardcore,Post-Hardcore,Noise Rock,Noise Rock,Midwest Emo,Dance-Punk,Indie Rock,Experimental Rock,Totalism,Indie Rock,Experimental Rock","2,3,3,2,4,1,1,1,1,1,1,1"
+Hip Hop,"Pop Rap,East Coast Hip Hop","4,1"
+Garage Rock Revival,"Indie Rock,Alternative Rock,Blues Rock,Pop Rock,Garage Punk,Hard Rock","6,4,1,1,1,1"
+East Coast Hip Hop,"Boom Bap,Hardcore Hip Hop,Abstract Hip Hop,Jazz Rap,Gangsta Rap,Mid-School Hip Hop,Conscious Hip Hop,Chipmunk Soul,Cloud Rap,Political Hip Hop,Drumless,Experimental Hip Hop,Psychedelia,Pop Rap,Trap","38,32,10,8,10,4,18,1,2,1,3,4,1,3,1"
+Boom Bap,"East Coast Hip Hop,Hardcore Hip Hop,Jazz Rap,Gangsta Rap,Conscious Hip Hop,East Coast Hip Hop,West Coast Hip Hop,Drumless,Conscious Hip Hop,Mid-School Hip Hop","38,15,7,8,3,2,5,1,7,1"
+Alternative R&B,"Art Pop,Neo-Soul,Contemporary R&B,Synthpop,Ambient Pop,Emo Rap,Electropop,Indietronica,Sophisti-Pop,Alt-Pop,Funky House,UKBass,Pop Rap,Synth Funk,Electronic,Trap","9,3,2,1,2,2,1,1,1,2,1,1,3,2,1,1"
+Art Pop,"Alternative R&B,Neo-Soul,Electropop,Neo-Psychedelia,Baroque Pop,Singer-Songwriter,Indie Folk,Pop Rock,Acappella,Experimental,Contemporary R&B,Ambient Pop,Art Rock,Post-Industrial,Dream Pop,Neo-Psychedelia,Synthpop,French Pop,Sophisti-Pop,Glam Rock,Pop Rock,Progressive Pop,Singer-Songwriter,Pop Rap,Downtempo,Flamenco Pop,Flamenconuevo,Alt-Pop,Indietronica,Chamber Pop,Piano Rock,Indie Pop,Progressive Pop,New Wave,Electropop,Alternative Rock,Glitch Pop,Pop,Tech House,Film Soundtrack,Psychedelic Soul,Ambient Pop,Electronic,Experimental Rock,Jazz Pop,Jazz Fusion,Alt-Pop,Electronic,Psychedelic Pop,Glam Punk,Art Rock,Folktronica,Trip Hop,Shibuya-kei,Psychedelic Pop,Indie Pop,Pop,Post-Industrial","9,2,3,2,4,5,1,2,1,2,4,3,1,1,3,1,2,1,4,2,3,5,4,1,1,1,1,1,2,5,1,4,3,1,1,1,2,1,1,1,1,1,2,2,1,1,1,1,2,1,2,1,1,1,1,1,1,1"
+Neo-Soul,"Alternative R&B,Art Pop,Psychedelic Soul,Funk,Southern Hip Hop,Pop Rap,West Coast Hip Hop,Jazz-Funk,Sound Collage,Contemporary R&B,Indietronica,Bedroom Pop,Neo-Psychedelia,Hypnagogic Pop","3,2,2,2,1,1,1,1,1,2,1,1,1,1"
+Psychedelic Rock,"Psychedelic Pop,Blues Rock,Neo-Psychedelia,Experimental,Progressive Rock,Garage Rock,Film Soundtrack,Electronic,Experimental Rock,Art Rock,Spoken Word,Canterbury Scene,Rock Opera,Psychedelic Folk,Acid Rock,Heavy Psych,Black Metal,Indie Rock,Garage Punk,Folk Rock,Jam Band,Tropicália,Mod,Krautrock,Country Rock,Garage Rock Revival","7,2,4,1,3,10,1,1,2,1,1,2,1,1,3,1,1,1,1,1,1,1,1,1,1,1"
+Thrash Metal,"Stoner Metal,Speed Metal,Groove Metal,Heavy Metal,Technical Thrash Metal,Avant-Garde Metal,Death Metal,Progressive Metal","1,2,2,2,3,1,1,1"
+Neo-Psychedelia,"Pop Rap,Experimental Hip Hop,Psychedelic Pop,Indietronica,Dream Pop,Progressive Pop,Synthpop,Synthpop,Psychedelic Pop,Space Rock Revival,Art Rock,Indietronica,Indie Pop,Freak Folk,Avant-Folk,Alternative Rock,Psychedelic Rock,Art Rock,Shoegaze,Plunderphonics,Experimental Rock,Psychedelic Rock,Indie Rock,Alternative Dance,Art Pop,Pop Rock,Alternative Rock,Post-Punk,Heartland Rock,Indie Rock,Britpop,Noise Pop,Chamber Pop,Shibuya-kei,Art Pop,Progressive Pop,Progressive Electronic,Math Rock,Experimental Rock,Electropop,Electronic,Psychedelic Soul,Lo-Fi/Slacker Rock,Shoegaze,Space Rock Revival,Noise Rock,Big Beat,Alt-Country,Jangle Pop,Dream Pop,Glitch Pop,Bedroom Pop,Indie Pop,Folktronica,Psychedelic Folk,Garage Rock Revival","1,1,15,5,12,2,3,1,3,2,1,3,5,1,1,2,4,4,2,1,4,2,3,1,1,2,5,1,1,1,3,2,1,1,1,1,1,1,1,1,2,1,2,1,1,2,1,1,1,1,1,1,1,1,1,1"
+Trip Hop,"Downtempo,Art Pop","1,1"
+Modal Jazz,"Cool Jazz,Post-Bop","1,4"
+Cool Jazz,"Modal Jazz,Christmas Music,Television Music,Film Score,Vocal Jazz,Standards,Hard Bop","1,1,1,1,1,1,1"
+Contemporary Folk,"Singer-Songwriter,Slowcore","24,3"
+Singer-Songwriter,"Contemporary Folk,Chamber Pop,Folk Rock,Indie Folk,Country Rock,Art Pop,Progressive Pop,Contemporary Folk,Chamber Folk,Progressive Folk,Country Rock,Folk Rock,Proto-Punk,Art Rock,Pop Rock,Folk Pop,Indie Folk,Alternative Rock,Slowcore,Psychedelic Folk,Psychedelic Rock,Lo-Fi/Slacker Rock,Pop,Heartland Rock,Baroque Pop,Country,Experimental Rock,Avant-Folk,Indie Rock,Art Rock,Art Pop,Alt-Country,Indie Rock,Ambient Pop,Alternative Rock,Neo-Soul,Punk Blues,Post-Punk,Country Pop,Indie Pop,Downtempo,Pop Rock,Piano Rock,MPB,Experimental,Post-Industrial,Avant-Folk,Psychedelic Folk,Blues Rock,Rock,Indie Pop,Slowcore,Lo-Fi/Slacker Rock,Bedroom Pop,Americana,Psychedelic Pop,Piano Rock,Acoustic Rock,New Wave,Progressive Folk,Christian Rock,Country,Roots Rock,Pop Soul,Film Soundtrack,Anti-Folk,Canterbury Scene,Americana,Folk Baroque,Heartland Rock","24,8,18,15,1,5,2,8,7,2,8,6,1,2,16,4,1,8,1,4,1,2,2,3,3,2,1,1,6,2,4,5,3,1,1,1,2,2,1,7,1,5,1,2,2,2,1,1,2,1,2,3,5,1,4,1,3,2,1,1,1,1,1,1,1,1,1,1,1,1"
+Art Pop,"Art Rock,Chamber Pop,Electronic,Progressive Pop,House,Singer-Songwriter,Glitch Pop,Indietronica,Alternative R&B,Indie Rock,Baroque Pop,Indie Pop,Pop Rock,Synthpop,Experimental Rock,Ambient Pop,Hypnagogic Pop,Psychedelic Pop,Neo-Psychedelia,Noise Pop,Experimental,Alt-Pop,Jazz Pop,New Wave,Film Soundtrack,Krautrock,Downtempo,J-Rock,Electropop,Satire,Minimal Synth,Alternative Rock,Alternative Dance,Post-Industrial,Darkwave,Experimental Hip Hop,Pop Rap,Avant-Folk,Dream Pop","6,4,11,15,1,5,4,7,3,3,4,6,4,5,3,7,1,2,1,2,2,2,1,3,1,1,2,1,2,1,2,2,1,1,1,1,1,1,1"
+Gothic Rock,"Post-Punk,Ethereal Wave","12,2"
+Electropop,"Synthpop,Art Pop,Hyperpop,Bubblegum Bass,Dance-Pop,Electronic Dance Music,Contemporary R&B,Electroclash,Pop Rock,Alt-Pop","9,3,1,2,7,1,2,2,1,3"
+Synthpop,"Electropop,Psychedelic Pop,Neo-Psychedelia,Indietronica,Indie Pop,Psychedelic Pop,Alternative R&B,Dance-Pop,Alternative Dance,Dream Pop,Art Pop,Chillwave,Hypnagogic Pop,Witch House,New Romantic,New Wave,Indie Pop,Alternative Rock,Alternative Rock,Pop Rock,Rock Opera,Electronic Dance Music,Electronic,Ambient Pop,Musical Comedy,Film Soundtrack,New Wave,Pop,Electroclash,Alt-Country,Progressive Pop,Hypnagogic Pop,Minimal Synth","9,2,3,1,2,1,1,4,3,3,5,4,1,1,3,3,3,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1"
+Power Pop,"Alternative Rock,Pop Punk,Indie Rock,Folk Pop,Pop Rock,Art Rock,Jangle Pop,Indie Pop,Progressive Pop","11,1,4,1,3,1,2,3,1"
+Dream Pop,"Shoegaze,Neo-Psychedelia,Progressive Pop,Indie Pop,Ethereal Wave,Indie Rock,Downtempo,Ambient Pop,Art Pop,Indietronica,Synthpop,Post-Rock,Alt-Pop,Indie Surf,Slowcore,Electronic,Alt-Country,Bedroom Pop,Post-Punk,Mandopop,J-Rock,Britpop","7,12,2,10,3,6,1,3,3,3,3,1,1,3,1,1,2,2,1,1,1,1"
+Shoegaze,"Dream Pop,Post-Punk,Noise Pop,Glitch Pop,IDM,Neo-Psychedelia,Blackgaze,Post-Metal,Drone Metal,Post-Rock,Christian Rock,Noise Rock,Indie Rock,Indie Rock,Noise Rock,Alternative Rock,Ambient","7,4,3,1,1,2,2,4,2,1,1,1,2,2,1,1,1"
+Ambient Techno,"IDM,Minimal Techno,Ambient,Ambient Dub,Dream Pop","1,2,3,1,1"
+IDM,"Ambient Techno,Glitch Pop,Shoegaze,Microhouse,Wonky,Folktronica,Nu Jazz,Electronic,UKBass,Progressive Electronic,Ambient,Drilland Bass,Footwork","1,1,1,1,1,1,2,2,1,1,1,2,1"
+Punk Rock,"New Wave,Pop Punk,Hardcore Punk,Post-Punk,Skate Punk,Indie Rock,Pop Punk,Noise Rock,Experimental Rock,Alternative Rock,Melodic Hardcore,Alternative Metal,Skate Punk,Folk Punk,Heartland Rock,Mod Revival","2,6,5,1,3,1,2,1,1,1,3,1,2,1,1,1"
+Blues Rock,"Hard Rock,Psychedelic Rock,Alternative Rock,Garage Rock Revival,Garage Rock,Singer-Songwriter,Garage Rock Revival,British Rhythm & Blues,Swamp Rock,Folk Rock,Rock,Southern Rock,Jam Band,Heavy Psych,Acid Rock,Heavy Metal,Punk Blues,Hard Rock,Folk Rock,Psychedelic Rock","8,2,1,2,2,4,1,3,1,2,2,4,1,1,1,1,1,1,1,1"
+Noise Rock,"Alternative Rock,Industrial Rock,Indie Rock,Lo-Fi/Slacker Rock,No Wave,Experimental Rock,Stoner Metal,Post-Hardcore,Math Rock,Punk Rock,Art Punk,Garage Punk,Shoegaze,Noisecore","10,2,4,2,4,9,1,11,4,1,1,1,1,1"
+Glam Rock,"Pop Rock,Art Rock,Art Rock,Experimental Rock,Hard Rock,Britpop,Pop Rock,Indie Rock,Chamber Pop","1,2,4,1,13,3,2,1,1"
+Indietronica,"Psychedelic Pop,Neo-Psychedelia,Dance-Punk,Art Pop,Progressive Pop,Indie Pop,Dream Pop,Alternative R&B,Electronic,Shibuya-kei,Neo-Psychedelia,Ethereal Wave,Dream Pop,Synthpop,New Wave,Ambient Pop,Indie Pop,Psychedelic Pop,Glitch Pop,Folktronica","4,5,3,7,3,2,3,1,1,1,2,1,1,2,1,1,1,1,1,1"
+Chamber Pop,"Singer-Songwriter,Twee Pop,Indie Pop,Pop Rock,Neo-Psychedelia,Art Pop,Indie Folk,Indie Rock,Art Rock,Folktronica","8,2,5,1,1,5,1,2,1,1"
+Instrumental Hip Hop,"Experimental Hip Hop,Plunderphonics,Jazz Rap,West Coast Hip Hop,Jazz,Television Music","3,2,2,1,1,1"
+Plunderphonics,"Instrumental Hip Hop,Experimental Hip Hop,Vaporwave,Sound Collage,Turntable Music,Musiqueconcrète,Mashup","2,2,2,1,1,1,1"
+French House,,
+Post-Punk Revival,"Indie Rock,Post-Punk","10,1"
+Folk Rock,"Singer-Songwriter,Country Rock,Contemporary Folk,Roots Rock,Alternative Rock,Pop Rock,Indie Folk,Indie Pop,Psychedelic Pop,Psychedelic Rock,Gothic Country,Progressive Rock,Hard Rock,Blues Rock,Indie Rock","18,4,2,1,1,3,3,2,1,4,1,2,1,1,2"
+Art Punk,"Art Rock,Post-Punk,Experimental Rock,Punk Blues,Noise Rock","1,1,2,2,1"
+Spiritual Jazz,"Avant-Garde Jazz,Free Jazz","1,1"
+Contemporary R&B,"Alternative R&B,Dance-Pop,Pop Rap,Neo-Soul,East Coast Hip Hop,Pop,Alt-Pop,Funk,New Jack Swing,Pop Soul,Trap,Electropop,Pop,Funk,Pop Rock,Bedroom Pop,Alt-Pop,J-Pop","2,7,7,4,1,2,1,1,1,1,1,2,3,1,1,1,2,1"
+Psychedelic Folk,"Indie Folk,Lo-Fi/Slacker Rock,Psychedelic Pop,Psychedelic Rock,Lo-Fi/Slacker Rock,Indie Folk,Avant-Folk,Progressive Folk,Freak Folk,Caribbean Folk Music,Singer-Songwriter,Folk Rock,Drone,Avant-Folk,Singer-Songwriter,Psychedelic Rock,Baroque Pop,Experimental Rock,Neo-Psychedelia,Folktronica,Neo-Psychedelia","1,1,2,1,1,1,2,1,3,1,4,1,1,1,1,1,1,1,1,1,1"
+Lo-Fi/Slacker Rock,"Indie Folk,Psychedelic Folk,Noise Rock,Indie Rock,Alternative Rock,Slowcore,Noise Pop,Emo,Alternative Rock,Singer-Songwriter,Indie Rock,Psychedelic Folk,Indie Folk,Experimental Rock,Neo-Psychedelia,Noise Rock,Twee Pop,Noise Pop,Hypnagogic Pop,Bedroom Pop,Singer-Songwriter,Avant-Folk,Psychedelic Pop","1,1,2,4,4,1,1,1,4,2,7,1,1,2,2,2,3,1,1,1,1,1,1"
+Jazz Rap,"East Coast Hip Hop,Conscious Hip Hop,West Coast Hip Hop,Instrumental Hip Hop,Abstract Hip Hop,Hardcore Hip Hop,Gangsta Rap","6,6,1,2,1,1,1"
+East Coast Hip Hop,"Jazz Rap,Conscious Hip Hop,Abstract Hip Hop,Conscious Hip Hop,Jazz Rap,Political Hip Hop,Hardcore Hip Hop,Neo-Soul,Contemporary R&B,Experimental Hip Hop,Boom Bap,Gangsta Rap,Boom Bap,Horrorcore,Trap,Pop Rap,Alternative R&B,Experimental Hip Hop,Abstract Hip Hop,Hip Hop,Drumless,Hip House,Hardcore Hip Hop,Trap Metal,Pop Rap,Gangsta Rap","6,8,22,4,2,3,5,1,1,9,2,2,2,1,6,2,1,2,1,1,1,1,2,1,2,1"
+Experimental Rock,"Noise Rock,Proto-Punk,Post-Rock,Experimental,Post-Punk,Satire,Psychedelic Rock,Gothic Rock,Neo-Psychedelia,Art Rock,Avant-Folk,Singer-Songwriter,Avant-Garde Metal,Funk Metal,Jazz-Rock,Avant-Prog,Industrial Rock,Synth Punk,Alternative Rock,Lo-Fi/Slacker Rock,Punk Rock,Art Pop,Free Improvisation,Industrial,Alternative Metal,Freak Folk,Psychedelic Folk,Musical Parody,Math Rock,Totalism,Drone,Noise,Progressive Pop,Indie Rock,Art Punk","10,1,6,3,5,3,6,1,4,5,1,1,3,1,3,2,1,1,3,2,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1"
+Noise Rock,"Experimental Rock,Proto-Punk,Alternative Rock,Math Rock,Experimental Rock,Drone Metal,Post-Metal,Drone,Experimental Hip Hop,Industrial Hip Hop,Abstract Hip Hop,No Wave,Totalism,Post-Hardcore,Math Rock,Art Punk,Punk Blues,Industrial Rock,Psychedelic Rock,Post-Rock,Alternative Rock,Indie Rock,Neo-Psychedelia,Lo-Fi/Slacker Rock,Post-Punk,Post-Punk,Shoegaze,Indie Rock,Garage Rock,Dance-Punk,Noise,Garage Punk,Noise Pop,Avant-Garde Metal,Industrial Rock,Industrial","10,1,1,2,2,1,1,2,1,1,1,3,1,5,2,1,2,2,2,1,3,1,2,2,4,2,1,2,1,1,1,1,1,1,1,1"
+Proto-Punk,"Experimental Rock,Noise Rock,Garage Rock,Glam Rock,Glam Punk,Art Rock,Hard Rock,Rock & Roll","1,1,4,1,1,1,1,1"
+Electronic,"Experimental Rock,Glitch Pop,Trip Hop,Post-Industrial,Experimental,Ambient Pop,Indietronica,Minimal Synth,Neo-Psychedelia,Art Pop,Modern Classical,Krautrock","2,1,1,6,5,1,1,1,2,1,1,1"
+Power Pop,"Alternative Rock,New Wave,Pop Rock,Pop Punk,Emo-Pop,Alternative Rock,Indie Rock,Mod Revival,New Wave,Hard Rock,Britpop,Indie Rock,Indie Pop,Pop Rock","5,2,2,3,1,1,1,1,1,1,1,1,1,1"
+Progressive Pop,"Art Pop,Dream Pop,Neo-Psychedelia,Singer-Songwriter,Indietronica,Baroque Pop,Art Rock,Baroque Pop,Symphonic Prog,Pop Rock,Psychedelic Pop,Indie Rock,Symphonic Rock,Indie Pop,Art Pop,Symphonic Rock,Pop Rock,Experimental Rock,Neo-Psychedelia,Psychedelic Pop,Power Pop,Pop Soul,Indie Pop,Synthpop,Experimental Rock","15,2,2,2,3,4,5,2,1,6,4,2,1,1,3,2,1,1,2,1,1,1,2,1,1"
+Blues Rock,"Psychedelic Rock,Acid Rock,Rock,Alternative Rock,Garage Rock Revival,Soul Blues,British Folk Rock,Experimental Rock,Art Rock,Singer-Songwriter,Southern Rock,British Blues,Electric Texas Blues,Hard Rock,Garage Rock","11,2,4,2,2,1,1,1,1,2,1,2,2,1,1"
+Psychedelic Rock,"Blues Rock,Acid Rock,Krautrock,Experimental Rock,Neo-Psychedelia,Progressive Rock,Psychedelic Pop,Psychedelic Folk,Experimental Rock,Satire,Neo-Psychedelia,Art Rock,Alternative Rock,Psychedelic Folk,Singer-Songwriter,Tropicália,Jazz-Rock,Avant-Garde Metal,Black Metal,Noise Rock,Folk Rock,New Orleans R&B,Psychedelic Soul,Free Improvisation,Canterbury Scene,Funk Rock,Tishoumaren,Garage Punk,Garage Rock,Space Rock,Psychedelic Soul,Electronic,Pop Rock,Mashup,Acid Rock,Psychedelic Pop,Blues Rock","11,3,7,2,1,3,1,1,6,1,2,1,1,1,1,2,2,1,1,2,4,1,1,1,1,1,1,1,1,2,1,1,1,1,2,1,1"
+Acid Rock,"Blues Rock,Psychedelic Rock,Heavy Psych,Blues Rock,Psychedelic Rock,Heavy Psych,Garage Rock,Funk Rock","2,3,1,1,3,1,1,1"
+Industrial Rock,"Electro-Industrial,Art Rock,Alternative Rock,Electronic,Industrial Metal,Experimental Rock,Industrial,Alternative Metal,Post-Industrial,Noise Rock","2,1,3,2,3,1,2,1,1,1"
+Folk Rock,"Hard Rock,Singer-Songwriter,Country Rock,Singer-Songwriter,Country Rock,Pop Rock,Country,Roots Rock,Folk Pop,Punk Blues,Post-Punk,Indie Folk,Folk Pop,Psychedelic Folk,Blues Rock,British Folk Rock,Celtic Rock,Celtic Punk,Slowcore,Pop Rock,Roots Rock,Contemporary Folk,Progressive Rock,Psychedelic Rock,Alt-Country,Americana,Indie Pop,Art Rock","1,21,4,6,2,2,1,2,3,1,1,2,2,1,2,1,1,1,2,1,2,3,1,1,1,1,1,1"
+Singer-Songwriter,"Indie Folk,Alternative Rock,Folk Rock,Experimental Rock,Chamber Folk,Contemporary Folk,Art Pop,Country Rock,Indie Pop,Pop Rock,Art Rock,Avant-Folk,Piano Rock,Americana,Piano Blues,Folk Pop,Alt-Country,Chamber Pop,Dark Cabaret,Country,Indie Rock,Blues Rock,Soft Rock,Blue-Eyed Soul,Vocal Jazz,Slowcore,Psychedelic Folk,Ambient,Sophisti-Pop,Jazz Pop,Anti-Folk,British Folk Rock,Roots Rock,Bedroom Pop,Heartland Rock,Progressive Folk,Ambient Pop,Acoustic Rock,Lo-Fi/Slacker Rock,Pop,Brill Building,Gothic Country,Dark Folk","17,3,21,7,7,26,5,1,8,7,6,5,11,6,3,8,4,6,4,2,5,4,2,1,2,5,4,1,2,1,2,1,2,1,2,1,1,2,1,1,1,1,1"
+Indie Folk,"Singer-Songwriter,Chamber Folk,Lo-Fi/Slacker Rock,Psychedelic Folk,Singer-Songwriter,Avant-Folk,Chamber Folk,Psychedelic Folk,Lo-Fi/Slacker Rock,Neo-Psychedelia,Folk Rock,Indie Pop,Chamber Pop,Indie Rock,Folk Punk,Folk Pop,Slowcore,Chamber Pop,Acoustic Rock,Anti-Folk,Alt-Country,Contemporary Folk","17,2,1,1,1,1,1,2,1,1,3,5,1,3,1,2,1,1,1,1,1,2"
+Stoner Rock,"Alternative Rock,Stoner Metal,Space Rock,Heavy Psych","2,5,1,1"
+Christian Hip Hop,Experimental Hip Hop,1
+IDM,"Downtempo,Drilland Bass,Glitch Hop,Wonky,Folktronica,Ambient Techno,Experimental,Deconstructed Club,Epic Collage,Glitch,Techno,Breakbeat,Atmospheric Drumand Bass,Musiqueconcrète","2,2,1,1,1,4,3,1,1,2,1,1,1,1"
+Downtempo,"IDM,Folktronica,Dream Pop,Ambient Pop,Alternative Rock,Singer-Songwriter,Trip Hop,Art Pop,Art Rock,Pop,Ambient,Dreampunk","2,1,1,1,1,1,1,2,1,1,1,1"
+House,"Art Pop,Post-Industrial,Dance-Pop,Electropop","1,1,1,1"
+Rap Metal,Alternative Metal,4
+Alternative Metal,"Rap Metal,Grunge,Funk Metal,Nu Metal,Groove Metal,Nu Metal,Progressive Metal,Shoegaze,Hard Rock,Experimental Rock,Avant-Garde Metal,Industrial Rock,Alternative Rock,Alternative Rock,Melodic Death Metal,Trance Metal,Gothic Metal","4,6,3,7,1,1,1,1,1,1,1,1,1,2,1,1,1"
+Krautrock,"Psychedelic Rock,Experimental Rock,Electronic,Progressive Electronic,Experimental,Space Rock","7,3,3,3,1,1"
+Symphonic Prog,Progressive Rock,9
+Alternative Metal,"Progressive Metal,Progressive Rock,Alternative Rock,Nu Metal,Grunge,Heavy Metal,Post-Hardcore,Metalcore,Punk Rock,Hard Rock","2,1,7,3,2,1,1,1,1,2"
+Progressive Metal,"Alternative Metal,Progressive Rock,Sludge Metal,Technical Death Metal,Metalcore,Heavy Metal,Melodic Death Metal,Death Metal,Djent,Progressive Rock,Atmospheric Black Metal,Pagan Black Metal,Metalcore,Avant-Garde Metal,Groove Metal,Hard Rock,Thrash Metal,Symphonic Black Metal,Melodic Metalcore,Rock Opera","2,2,4,3,1,2,1,3,4,4,1,1,1,2,1,1,1,1,1,1"
+Hardcore Hip Hop,"Experimental Hip Hop,Abstract Hip Hop,Industrial Hip Hop,Southern Hip Hop,West Coast Hip Hop,Political Hip Hop,East Coast Hip Hop,Conscious Hip Hop","1,2,1,2,3,1,2,1"
+Abstract Hip Hop,"Hardcore Hip Hop,Experimental Hip Hop,Industrial Hip Hop,Industrial Hip Hop,East Coast Hip Hop,Experimental Hip Hop,Glitch Hop,Deconstructed Club,Glitch Hop,Noise Rock,West Coast Hip Hop,Jazz Rap,Hardcore Hip Hop,Jazz Rap,Conscious Hip Hop,Drumless,Conscious Hip Hop,East Coast Hip Hop,Psychedelia,Cloud Rap,Southern Hip Hop","2,11,2,5,10,9,1,1,1,1,2,1,3,1,2,2,2,1,1,2,1"
+Plunderphonics,"Dance,Ambient,Neo-Psychedelia","1,1,1"
+Dance,Plunderphonics,1
+Future Garage,Dubstep,1
+Dubstep,Future Garage,1
+Soft Rock,"Pop Rock,Singer-Songwriter,Blue-Eyed Soul,Country Rock,Indie Pop,Indie Pop,Piano Rock","4,2,1,1,1,1,1"
+Midwest Emo,"Experimental Rock,Dream Pop,Math Rock,Alternative Rock,Post-Rock,Emo-Pop","1,1,1,1,1,1"
+Post-Rock,"Experimental Rock,Experimental,Art Rock,Chamber Pop,Ambient Pop,Dream Pop,Drone,Dream Pop,Ambient,Ambient Pop,Noise Rock,Alternative Rock,Shoegaze,Space Rock Revival,Math Rock,Atmospheric Sludge Metal,Post-Metal,Midwest Emo,Screamo,Post-Hardcore,Slowcore","6,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2"
+Garage Rock Revival,"Indie Rock,Alternative Rock,Blues Rock,Blues Rock,Alternative Rock,Southern Rock,Garage Rock,Psychedelic Rock,Neo-Psychedelia","3,3,2,2,1,1,1,1,1"
+Avant-Garde Jazz,"Third Stream,Jazz-Rock,Post-Bop,Drone Metal,Grindcore,Film Soundtrack,Free Jazz","1,1,3,1,1,1,1"
+Third Stream,"Avant-Garde Jazz,Post-Minimalism,Modern Classical","1,1,1"
+Disco,"Electronic,Pop","1,1"
+Merseybeat,Pop Rock,4
+Industrial Rock,"Noise Rock,No Wave,Alternative Dance,Experimental Rock,No Wave,Noise Rock,Electro-Industrial,Industrial Metal,Alternative Rock","2,1,1,1,2,2,2,2,2"
+Hyperpop,"Electropop,Electronic Dance Music,Indie Pop","2,2,1"
+Neo-Psychedelia,"Psychedelic Rock,Psychedelic Pop,Art Pop,Indie Rock,Experimental,Art Rock,Folktronica,Post-Industrial,Hypnagogic Pop,Electronic,Experimental Rock,Indie Folk,Noise Pop,Space Rock Revival,Dream Pop,Space Rock,Jazz-Rock,Jangle Pop,Post-Punk,Indietronica,Indie Pop,Alternative Rock,Progressive Pop,Shibuya-kei,Funk Rock,Psychedelic Folk,Synth Punk,Ambient,Film Score,Neo-Soul,Symphonic Rock","1,11,2,3,2,6,1,1,1,1,4,1,3,5,4,3,1,1,1,2,2,2,2,1,1,1,1,1,1,1,1"
+Glitch Hop,"Experimental Hip Hop,Industrial Hip Hop,IDM,Wonky,Industrial Hip Hop,Abstract Hip Hop,Experimental Hip Hop,Deconstructed Club,Experimental,Sound Collage,Nu Jazz,Deconstructed Club,Wonky,Glitch Pop","3,1,1,1,1,1,3,1,1,1,1,1,1,1"
+Southern Hip Hop,"Hardcore Hip Hop,Trap,Cloud Rap,Pop Rap,Rage,Experimental Hip Hop,Memphis Rap,Horrorcore,Gangsta Rap,Gangsta Rap,Hardcore Hip Hop,Dirty South,Dirty South,Conscious Hip Hop,Jazz Rap,Experimental Hip Hop,Instrumental Hip Hop,Pop Rap","2,31,1,4,1,1,4,2,3,3,1,1,1,1,1,1,1,1"
+Synthpop,"Neo-Psychedelia,Psychedelic Pop,New Wave,Post-Punk,Electronic,Alt-Pop,Bitpop,Dance-Pop,Electropop,Pop Rock,Alternative Dance,Art Pop,Hypnagogic Pop,New Romantic,Noise Pop,Darkwave,New Rave,Chillwave,Dream Pop,Hi-NRG,Electro-Disco,Indietronica,Synth Punk,Futurepop,Coldwave","1,1,13,1,3,3,1,7,9,2,2,2,2,6,1,1,1,1,1,1,1,2,1,1,1"
+Jazz-Rock,"Jazz Fusion,Pop Rock,Yacht Rock,Art Rock,Experimental Rock,Progressive Rock,Alternative Rock,Avant-Prog,Latin Rock","3,2,2,2,2,1,3,1,1"
+Jazz Fusion,"Jazz-Rock,Jazz-Funk,Nu Jazz,Wonky,Canterbury Scene,Jazz-Rock,Progressive Pop,Art Pop,Jazz Pop,Hardcore Punk,Art Punk","3,2,2,1,1,1,1,1,1,1,1"
+Jazz Fusion,"Avant-Garde Jazz,Modal Jazz,Jazz-Funk,Jazz-Rock,Nu Jazz,Film Score,Spiritual Jazz","3,1,2,5,1,1,1"
+Avant-Garde Jazz,"Jazz Fusion,Jazz-Funk,Third Stream,Experimental Big Band,Spiritual Jazz,Free Jazz,Nu Jazz","3,1,1,1,1,1,1"
+Soul,"Rhythm & Blues,Pop Soul,Soul Jazz,Funk,Country Soul","2,1,1,1,1"
+Contemporary R&B,"Pop,Dance-Pop,Art Pop,Pop Rock,Funk Rock,Electropop,Alternative R&B,Funk,Neo-Soul,Synth Funk","14,4,4,1,1,1,1,1,2,1"
+Pop,"Contemporary R&B,Dance-Pop,Disco,Dance-Pop,Contemporary R&B,Pop Rap,Trap,New Jack Swing,Art Pop,Mashup,Musical Comedy,Singer-Songwriter,Brill Building,Pop Rock","14,1,1,1,2,1,1,1,1,1,1,1,1,2"
+Dance-Pop,"Contemporary R&B,Pop,Synthpop,Pop Rock,New Wave,Indie Pop,Alternative Dance,K-Pop,Future Bass,Electropop,City Pop,Hi-NRG,Teen Pop,New Jack Swing,Pop Rap,Electropop,J-Pop","4,1,7,2,2,1,1,2,1,7,1,1,2,1,1,2,1"
+Dance-Punk,"Indietronica,New Wave,Indie Rock,Math Rock,New Rave,Riot Grrrl,Post-Punk Revival,Noise Rock","3,1,2,1,2,1,1,1"
+Drilland Bass,"IDM,Breakcore,Modern Classical","2,1,1"
+Southern Hip Hop,"Trap,Conscious Hip Hop,Pop Rap,Neo-Soul,Gangsta Rap,Hardcore Hip Hop,Cloud Rap,Experimental Hip Hop,Dirty South,Abstract Hip Hop,Film Soundtrack","3,6,3,1,4,2,2,1,2,1,1"
+Trap,"Southern Hip Hop,Pop Rap,West Coast Hip Hop,Hardcore Hip Hop,Cloud Rap,Pop Rap,UKHip Hop,Pop,Emo Rap,Contemporary R&B,Comedy Rap,Novelty,Gangsta Rap,East Coast Hip Hop,Alternative R&B,Emo Rap","3,8,3,1,2,5,1,1,1,1,1,1,1,1,1,1"
+Noise Pop,"Shoegaze,Post-Punk,Lo-Fi/Slacker Rock,Emo,Experimental Rock,Neo-Psychedelia,J-Rock,J-Pop,Alternative Rock,Indie Rock,Dream Pop,Noise Rock","3,1,1,1,1,2,2,1,3,5,1,1"
+Country Rock,"Folk Rock,Singer-Songwriter,Singer-Songwriter,Folk Rock,Alt-Country,Roots Rock,Pop Rock,Soft Rock,Roots Rock,Folk Punk,Cowpunk,Indie Folk,Americana,Psychedelic Rock","4,1,1,2,2,2,1,1,1,1,1,1,1,1"
+Trap,"Cloud Rap,Southern Hip Hop,Pop Rap,Rage,Experimental Hip Hop,Gangsta Rap,East Coast Hip Hop,West Coast Hip Hop,Dirty South,Emo Rap","2,31,12,1,2,4,6,4,1,1"
+Cloud Rap,"Trap,Southern Hip Hop,East Coast Hip Hop,Abstract Hip Hop,Southern Hip Hop,Experimental Hip Hop,Gangsta Rap,Hex D,Electropop,Abstract Hip Hop,Hardcore Hip Hop,West Coast Hip Hop,Conscious Hip Hop","2,1,2,1,2,1,1,1,1,2,1,1,1"
+Twee Pop,"Chamber Pop,Indie Pop,Indie Pop,Psychedelic Pop","2,2,2,1"
+Wonky,"IDM,Glitch Hop,Nu Jazz,Jazz Fusion,Glitch Hop,Instrumental Hip Hop,UKBass,Purple Sound,Future Bass,Future Bass,Glitch Pop","1,1,1,1,1,1,1,1,1,1,1"
+Britpop,"Alternative Rock,Neo-Psychedelia,Glam Rock,Art Rock,Power Pop,Indie Rock,Pop Rock","3,3,3,1,1,1,1"
+Gangsta Rap,"West Coast Hip Hop,East Coast Hip Hop,Southern Hip Hop,Hardcore Hip Hop,Mobb Music,Trap,Pop Rap,Ratchet Music","5,2,3,1,1,1,1,1"
+Experimental,"Experimental Rock,Post-Rock,Experimental Hip Hop,Glitch Hop,Neo-Psychedelia,Psychedelic Rock,Progressive Rock,Post-Industrial,Electronic,Acappella,Art Pop,Electronic,Post-Industrial,Progressive Pop,Ambient Pop,IDM,Ambient Pop,Avant-Folk,Art Pop,Psychedelic Pop,Sound Collage,Post-Minimalism,Folktronica,Krautrock","3,1,1,1,2,1,1,2,3,1,2,5,5,1,2,3,1,1,2,1,1,1,1,1"
+Proto-Punk,"Garage Rock,Hard Rock,Singer-Songwriter,Art Rock","3,2,1,1"
+Garage Rock,"Proto-Punk,Hard Rock,Psychedelic Rock,Spoken Word,Indie Rock,Acid Rock,Rock & Roll,Pop Rock,Blues Rock,Spoken Word,Spaghetti Western","3,2,10,1,1,1,1,1,1,1,1"
+Hyperpop,"Electropop,Bubblegum Bass,Bubblegum Bass","1,1,1"
+Bubblegum Bass,"Electropop,Hyperpop","2,1"
+Glitch Pop,"IDM,Shoegaze,Ambient Pop,Alternative R&B,Art Pop,Vaporwave,Glitch Hop,Indietronica","1,1,1,2,2,1,1,1"
+NWOBHM,Heavy Metal,6
+Heavy Metal,"NWOBHM,Hard Rock,Avant-Garde Metal,Speed Metal,NWOBHM,Thrash Metal,Alternative Metal,Glam Metal,Blues Rock,Progressive Metal,Traditional Doom Metal,USPower Metal,Power Metal","6,18,1,2,2,2,1,2,1,2,1,2,1"
+Modal Jazz,"Jazz Fusion,Third Stream,Post-Bop","1,1,2"
+Art Punk,"New Wave,Punk Rock,Post-Punk,Post-Punk,Post-Hardcore,Indie Rock,Experimental Rock,Noise Rock,Progressive Rock,Zolo,Art Rock,Post-Hardcore,Hardcore Punk,Jazz Fusion,Experimental Rock","4,2,4,25,2,2,5,1,2,2,1,1,1,1,1"
+Baggy/Madchester,Alternative Dance,1
+Blackgaze,"Post-Metal,Shoegaze,Atmospheric Sludge Metal","7,2,1"
+Post-Metal,"Blackgaze,Drone Metal,Drone,Noise Rock,Atmospheric Sludge Metal,Shoegaze,Blackgaze,Shoegaze,Avant-Garde Metal,Experimental Rock,Doom Metal,Gothic Rock,Post-Rock,Atmospheric Black Metal,Drone Metal,Atmospheric Sludge Metal,Noise,Post-Rock","7,3,1,1,12,5,2,4,1,1,1,1,1,2,1,1,1,1"
+Chamber Folk,"Indie Folk,Singer-Songwriter,Progressive Folk,Contemporary Folk,Neoclassical New Age,Ghazal","2,7,2,1,1,1"
+Film Soundtrack,"Pop Rock,Synth Funk,Psychedelic Pop,Pop Rock,Film Score,Psychedelic Rock,Art Pop,Musical Comedy,Synthpop,Acoustic Rock,Singer-Songwriter,Avant-Garde Jazz,Comedy Rock,Acoustic Rock,Southern Hip Hop","1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+Synth Funk,"Pop Rock,Film Soundtrack,New Wave,Alternative R&B,Contemporary R&B","1,1,1,2,1"
+New Wave,"Synthpop,Post-Punk,Art Rock,Progressive Rock,Post-Punk,Alternative Rock,Pop Rock,Dance-Pop,Pop Rock,Alternative Dance,Dance-Punk,New Romantic,New Romantic,Synthpop,Art Rock,Art Pop,Mod Revival,Power Pop,Indietronica,Singer-Songwriter,Jangle Pop,Punk Rock,Heartland Rock,Blue-Eyed Soul","13,2,3,2,4,1,6,2,1,2,1,2,2,3,1,3,3,1,1,1,1,1,1,1"
+Chamber Folk,"Singer-Songwriter,Contemporary Folk,Indie Folk,Indie Folk,Avant-Folk,Progressive Folk,Post-Rock,French Pop,Chanson,Experimental Rock","7,2,1,1,2,1,3,1,1,1"
+Contemporary Folk,"Singer-Songwriter,Chamber Folk,Folk Rock,Singer-Songwriter,Americana,Indie Folk,Slowcore,Alt-Country,Country,Chamber Folk,Slowcore,British Folk Rock,Folk Rock,Country,Folk Pop,Folk Pop,Alt-Country,Indie Folk,Folk Baroque","26,2,2,8,5,5,1,1,2,1,2,1,3,1,2,1,2,2,1"
+Lo-Fi/Slacker Rock,"Indie Rock,Psychedelic Folk,Indie Folk,Singer-Songwriter,Bedroom Pop,Anti-Folk,Noise Pop,Experimental Rock","4,1,1,5,3,1,2,1"
+Deconstructed Club,"Industrial Hip Hop,Abstract Hip Hop,Glitch Hop,Experimental Hip Hop,Bubblegum Bass,IDM,Epic Collage","1,1,1,1,1,1,1"
+Math Rock,"Noise Rock,Experimental Rock,Neo-Psychedelia,J-Rock,Indie Rock,Post-Rock,Midwest Emo,Post-Hardcore","2,3,1,2,1,1,1,1"
+Atmospheric Black Metal,"Pagan Black Metal,Blackgaze,Ambient,Avant-Garde Metal,Black Metal,Post-Metal,Progressive Metal,Symphonic Black Metal","4,1,1,1,3,2,1,2"
+Bubblegum Bass,"Deconstructed Club,Hyperpop,Electropop","1,1,1"
+Progressive Folk,"Chamber Folk,Singer-Songwriter,Singer-Songwriter,Experimental Rock","2,2,1,1"
+Country Rock,"Folk Rock,Singer-Songwriter,Country,Pop Rock,Roots Rock","4,8,3,1,1"
+Punk Rock,"Art Punk,Post-Punk,Surf Punk,Hardcore Punk,New Wave","2,1,1,2,1"
+Avant-Prog,"Jazz-Rock,Progressive Rock","1,1"
+Space Rock Revival,"Neo-Psychedelia,Art Rock","2,1"
+Ethereal Wave,"Dream Pop,Ambient Pop,Gothic Rock,Post-Punk,Darkwave","3,1,2,1,1"
+Indietronica,"Indie Pop,Synthpop,Neo-Psychedelia,Psychedelic Pop,Dream Pop,Indie Rock,Art Pop,Electronic Dance Music,Folktronica,Alternative Dance,Alt-Pop,Neo-Soul,Glitch Pop,Noise Pop,Electropop,Glitch,New Rave,Shibuya-kei","5,1,3,1,1,4,2,1,1,2,2,1,3,1,2,1,1,1"
+Pop Punk,"Alternative Rock,Punk Rock,Rock Opera,Power Pop,Pop Rock,Emo-Pop,Indie Rock,Skate Punk,Midwest Emo","5,6,1,3,5,7,2,5,1"
+Post-Hardcore,"Indie Rock,Hardcore Punk,Math Rock,Noise Rock,Post-Punk,Emo,Alternative Rock,Midwest Emo,Screamo,Pop Punk,Art Punk,Melodic Hardcore,Sasscore","6,2,3,5,2,4,3,1,2,1,1,1,1"
+Dream Pop,"Shoegaze,Indie Pop,Alt-Pop,Ambient Pop,Post-Rock,Slowcore,Ethereal Wave,Gothic Rock,Post-Punk,Indietronica,Midwest Emo,Indie Pop,Neo-Psychedelia,Space Rock Revival,Space Rock,Film Score,Alternative Rock,Pop Rock,Synthpop,Art Rock,Jangle Pop,Neo-Psychedelia,Indietronica,Ambient,Noise Pop,Indie Rock,Twee Pop,Jangle Pop,Ambient Techno,Art Pop,Psychedelic Pop","3,4,1,3,1,3,2,1,1,1,1,1,4,2,2,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1"
+Baroque Pop,"Psychedelic Pop,Art Pop,Progressive Pop,Pop Rock,Blue-Eyed Soul,Sunshine Pop","3,4,4,5,1,1"
+Alt-Pop,"Synthpop,Indie Pop,Dream Pop,Pop Rap,Electropop,Dream Pop,Ambient Pop,Alternative R&B,Art Pop,Indietronica,Ambient Pop,Pop Rock,Pop Rap,Pop Rock,Art Pop,Electropop,Bedroom Pop,Contemporary R&B","3,3,1,1,2,1,1,2,2,2,1,4,1,1,1,3,1,2"
+Gangsta Rap,"East Coast Hip Hop,Boom Bap,G-Funk,West Coast Hip Hop,West Coast Hip Hop,G-Funk,Southern Hip Hop,Conscious Hip Hop,Trap,Southern Hip Hop,Hardcore Hip Hop,Drill,Political Hip Hop,Dirty South,Dirty South,Cloud Rap,Experimental Hip Hop,Jazz Rap,East Coast Hip Hop","10,8,2,2,13,1,4,3,4,3,5,1,4,1,1,1,2,1,1"
+Alt-Pop,"Electropop,Alternative R&B,Chamber Pop,Contemporary R&B,Art Pop","1,1,1,1,1"
+Electropop,"Alt-Pop,Alternative R&B,Synthpop,UKHip Hop,Alternative R&B,Dance-Pop,Contemporary R&B,Pop Rap,Alt-Pop,Hyperpop,Industrial Hip Hop,UKHip Hop,Political Hip Hop,Art Pop,Psychedelic Pop,Neo-Psychedelia,New Rave,Indie Pop,Pop Rap,Electronic Dance Music,Bubblegum Bass,Experimental Hip Hop,Pop Rock,House,Art Pop,Pop Rock,Hex D,Cloud Rap,Alternative Rock,Indietronica,Glitch Pop,Post-Industrial,Witch House,Dance-Pop,Indie Rock,Electro-Industrial,J-Pop","1,1,9,3,1,8,1,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,4,1,2,1,1,1,1,2,1,1,1,2,1,1,1"
+Alternative R&B,"Alt-Pop,Electropop,Art Pop,Electronic,Cloud Rap,Emo Rap,Pop Rap,Emo Rap,Glitch Pop,Contemporary R&B,East Coast Hip Hop,Ambient Pop,West Coast Hip Hop,Synth Funk,Neo-Soul,Sophisti-Pop,Smooth Soul,Chillwave","1,1,3,1,4,2,6,1,2,1,1,1,1,1,2,1,1,1"
+Downtempo,"Ambient Pop,Art Pop,Electronic","2,1,1"
+Ambient Pop,"Downtempo,Alternative R&B,Art Pop,Dream Pop,Downtempo,Glitch Pop,Progressive Pop,Experimental,Ethereal Wave,Post-Industrial,Experimental Rock,Art Pop,Electronic,Ambient,Electronic,Alt-Pop,Post-Rock,Pop Rap,Alternative R&B,Indietronica,Singer-Songwriter","2,2,3,3,1,1,1,2,1,1,1,7,1,2,3,1,1,1,1,1,1"
+Funk Rock,"Alternative Rock,Psychedelic Rock,Acid Rock,Rap Rock,P-Funk,Funk Metal,Experimental Rock","8,1,1,1,1,1,1"
+Hardcore Punk,"Punk Rock,Skate Punk,Sludge Metal,Black'n'Roll,Horror Punk,Art Punk,Jazz Fusion","5,2,1,1,1,1,1"
+Symphonic Prog,"Progressive Rock,Baroque Pop,Art Rock,Progressive Pop","13,1,1,1"
+Post-Punk Revival,"Indie Rock,Pop Rock,Dance-Punk","7,1,1"
+Progressive Metal,"Death Metal,Sludge Metal,Metalcore,Technical Death Metal,Avant-Garde Metal,Stoner Metal,Progressive Rock,Alternative Metal,Groove Metal,Symphonic Metal,Technical Thrash Metal,Rock Opera,Black Metal,Melodic Metalcore,Neoclassical Metal,Heavy Metal,Folk Metal,Melodic Death Metal,USPower Metal","3,1,2,1,5,1,2,1,1,2,1,1,2,1,1,2,1,1,1"
+Ambient,"Electronic,Drone,Electroacoustic,Dreampunk,Turntable Music,Ambient Pop,Post-Rock,Ambient Techno,Modern Classical,Post-Industrial,Glitch,Progressive Electronic,Dream Pop,IDM,New Age,Tape Music,Video Game Music,Shoegaze,Krautrock,Television Music,Downtempo","9,12,3,2,1,2,1,2,3,1,2,2,1,1,1,1,1,1,1,1,1"
+Freak Folk,"Neo-Psychedelia,Avant-Folk","1,1"
+Avant-Folk,"Freak Folk,Neo-Psychedelia,Singer-Songwriter,Indie Folk,Neoclassical Darkwave,Experimental Rock,Singer-Songwriter,Ambient Pop,Experimental,Drone,Psychedelic Folk,Progressive Folk,Psychedelic Folk,Psychedelic Pop,Lo-Fi/Slacker Rock,Free Folk,Art Pop,Neofolk","1,1,5,1,1,1,1,1,1,2,1,1,2,1,1,1,1,1"
+Emo,"Indie Rock,Alternative Rock,Post-Hardcore","2,1,2"
+No Wave,"Noise Rock,Industrial Rock","4,1"
+Glitch Pop,"Art Pop,Electronic,Ambient Pop,Indietronica,Noise Pop,Neo-Psychedelia,Electropop,Future Bass,Wonky,Experimental,Glitch","4,1,1,3,1,1,1,1,1,1,1"
+Technical Death Metal,"Death Metal,Progressive Metal,Avant-Garde Metal","3,3,2"
+Nu Metal,"Rap Rock,Alternative Metal,Rap Metal,Brostep","5,7,3,1"
+Rap Rock,"Nu Metal,Rap Metal,Funk Rock,Alternative Rock","5,2,1,1"
+Dance-Pop,"Synthpop,Nu-Disco,Disco,Contemporary R&B,Pop,Electropop,Euro House,House,Pop Rock","4,4,2,7,1,8,1,1,2"
+Hard Bop,"Post-Bop,Cool Jazz","1,1"
+Stoner Metal,"Doom Metal,Stoner Rock,Sludge Metal,Southern Metal","6,4,2,1"
+Doom Metal,"Stoner Metal,Death Doom Metal,Gothic Metal,Atmospheric Sludge Metal,Traditional Doom Metal","6,2,1,1,1"
+Mathcore,"Metalcore,Sasscore","2,2"
+Metalcore,"Mathcore,Progressive Metal,Sludge Metal,Progressive Metal,Alternative Metal","2,2,1,1,1"
+Electro-Industrial,"Industrial Rock,Deconstructed Club","2,1"
+Rage,"Trap,Southern Hip Hop,Experimental Hip Hop","1,1,1"
+UKHip Hop,"Conscious Hip Hop,Electropop,Trap,Experimental Hip Hop","3,3,1,1"
+Twee Pop,"Indie Pop,Chamber Pop,Jangle Pop,Noise Pop,Lo-Fi/Slacker Rock,Dream Pop","9,3,2,1,3,1"
+Rock Opera,"Pop Punk,Alternative Rock,Progressive Rock,Psychedelic Rock,Pop Rock,Synthpop,Comedy Rock,Progressive Metal,Progressive Rock,Heavy Metal,Power Metal,Art Rock","1,1,1,1,1,1,1,1,2,1,1,1"
+Indie Pop,"Indie Rock,Dream Pop,Alt-Pop,Jangle Pop,Chamber Pop,Singer-Songwriter,Art Pop,Progressive Pop,Synthpop,Alternative Rock,Alternative Dance,Dance-Pop,Pop Rock,Electropop,Pop Rap,Indie Surf,New Rave,Soft Rock,Indietronica,Soundtracks,Folk Rock,Alt-Country,Neo-Psychedelia,Piano Rock,Psychedelic Pop,Twee Pop,Post-Punk","7,4,3,2,3,7,4,1,3,4,1,1,4,1,1,5,1,1,1,1,1,1,1,1,1,2,1"
+Slowcore,"Lo-Fi/Slacker Rock,Dream Pop,Singer-Songwriter,Contemporary Folk,Indie Pop,Space Rock Revival,Folk Rock,Post-Rock","1,3,1,1,1,1,2,2"
+Glitch Hop,"Experimental Hip Hop,Abstract Hip Hop,Wonky,Instrumental Hip Hop","2,1,1,1"
+Bedroom Pop,"Jangle Pop,Psychedelic Pop,Lo-Fi/Slacker Rock,Singer-Songwriter,Singer-Songwriter,Indie Pop,Dream Pop,Indie Surf,Hypnagogic Pop,Lo-Fi/Slacker Rock,Sophisti-Pop,Psychedelic Pop,Neo-Psychedelia,Indie Rock","2,1,3,1,1,2,2,1,2,1,1,1,1,1"
+Garage Rock,"Proto-Punk,Blues Rock,Noise Rock,Psychedelic Rock,Garage Punk,Pop Rock,Mod,Garage Rock Revival,Hard Rock,Rock & Roll","4,2,1,1,1,1,1,1,1,1"
+Folk Punk,"Alternative Rock,Acoustic Rock,Anti-Folk,Cowpunk,Country Rock,Punk Rock","1,1,2,1,1,1"
+Acoustic Rock,"Folk Punk,Alternative Rock,Alternative Rock,Post-Grunge,Hard Rock,Comedy Rock,Singer-Songwriter,Indie Folk,Film Soundtrack,Folk Pop","1,1,1,1,2,2,2,1,1,1"
+Stoner Metal,"Stoner Rock,Noise Rock,Thrash Metal,Progressive Metal,Doom Metal,Heavy Psych,Stoner Rock,Sludge Metal","5,1,1,1,2,1,1,1"
+Heartland Rock,"Singer-Songwriter,Indie Rock,Neo-Psychedelia,Pop Rock,Punk Rock","3,2,1,1,1"
+Synth Punk,"Minimal Synth,Post-Industrial,Experimental Rock","1,1,1"
+Minimal Synth,"Synth Punk,Industrial,Electronic,Art Pop,Satire,Darkwave,Hypnagogic Pop,Synthpop","1,1,1,2,1,1,1,1"
+Electronic Dance Music,"West Coast Hip Hop,Experimental Hip Hop,Hardcore Hip Hop,Indietronica,Hyperpop,Electropop,Electropop,Synthpop","1,1,1,1,2,1,1,1"
+Gothic Rock,"Post-Punk,Experimental Rock,Post-Punk,Ethereal Wave,Dream Pop,Darkwave,Alternative Rock,Neofolk,Doom Metal,Post-Metal,Darkwave","5,1,2,2,1,1,1,1,1,1,1"
+Deep House,,
+Political Hip Hop,"Hardcore Hip Hop,East Coast Hip Hop,Conscious Hip Hop,West Coast Hip Hop,Gangsta Rap,Hardcore Hip Hop,Industrial Hip Hop,UKHip Hop,Electropop,Pop Rap","1,1,3,5,4,1,1,1,1,1"
+Psychedelic Soul,"Funk,Neo-Soul,Art Rock,Jazz-Funk,Pop Rock,Neo-Psychedelia,Electronic,Psychedelic Rock","1,2,1,1,1,1,1,1"
+Funk,"Psychedelic Soul,Neo-Soul,Film Soundtrack,Chicago Soul,Neo-Soul,Contemporary R&B,West Coast Hip Hop,Contemporary R&B,Samba-rock,MPB,Soul,Chicago Soul","1,2,1,1,1,1,1,1,1,1,1,2"
+Roots Rock,"Rock,Folk Rock,Country Rock","1,2,2"
+Ambient,"Plunderphonics,Video Game Music,Psychedelic Folk,Tape Music,Minimalism,Singer-Songwriter,Post-Rock,Ambient Techno,Minimal Techno,Turntable Music,British Dance Band,Atmospheric Black Metal,Avant-Garde Metal,Shoegaze,Minimalism,Experimental,Drone,Dungeon Synth,Film Score,Electronic,Neo-Psychedelia,Film Score,Progressive Electronic,Synthwave,Glitch,Krautrock","1,2,2,4,5,1,1,3,2,3,1,1,1,1,1,1,2,1,3,1,1,1,2,1,1,1"
+Jazz-Funk,Jazz Fusion,2
+Political Hip Hop,"East Coast Hip Hop,Hardcore Hip Hop,Conscious Hip Hop","3,2,3"
+Post-Bop,Modal Jazz,2
+Nu-Disco,Dance-Pop,4
+G-Funk,"West Coast Hip Hop,Gangsta Rap","2,2"
+Memphis Rap,"Southern Hip Hop,Horrorcore","4,2"
+Drone Metal,"Post-Metal,Drone,Noise Rock,Sludge Metal,Dark Ambient,Shoegaze,Experimental Rock","3,5,1,1,1,2,1"
+Drone,"Drone Metal,Post-Metal,Noise Rock,Ambient,Electroacoustic,Post-Rock,Dark Ambient,Noise,Dark Ambient,Turntable Music,Sound Collage,Avant-Folk,Tape Music,Experimental Rock,Noise","5,1,2,12,2,1,1,1,1,1,1,1,1,1,1"
+Post-Bop,"Modal Jazz,Hard Bop,Avant-Garde Jazz","4,1,3"
+Sludge Metal,"Progressive Metal,Metalcore,Drone Metal,Stoner Metal","4,1,1,1"
+Satire,"Experimental Rock,Psychedelic Rock,Art Pop,Minimal Synth,Musical Parody,Comedy Rock,Musical Parody","3,1,1,1,1,1,1"
+Emo,"Shoegaze,Noise Pop,Lo-Fi/Slacker Rock,Indie Rock,Alternative Rock,Post-Hardcore,Indie Rock,Alternative Rock,Midwest Emo,Noise Pop,Post-Hardcore","2,1,1,2,1,4,1,2,1,1,1"
+Alternative Dance,"Indie Rock,Neo-Psychedelia,Synthpop,Industrial Rock,Electronic,Alternative Rock","2,1,3,1,1,1"
+NWOBHM,"Heavy Metal,Speed Metal,Heavy Metal,Hard Rock","1,2,2,1"
+Electro House,Progressive Rock,1
+Folk Pop,"Singer-Songwriter,Folk Rock,Indie Folk,Contemporary Folk,Indie Pop","4,3,2,1,1"
+Disco,Dance-Pop,2
+Post-Metal,"Folk Metal,Blackgaze","1,1"
+Folk Metal,"Post-Metal,Progressive Metal","1,1"
+Post-Minimalism,"Third Stream,Experimental,Electronic,Chamber Music","1,1,1,1"
+Hardcore Punk,"Post-Hardcore,Horror Punk,Punk Rock,Crossover Thrash,Anarcho-Punk,Deathrock","2,1,2,1,1,1"
+Smooth Soul,Sophisti-Pop,2
+Nu Metal,"Alternative Metal,Groove Metal,Alternative Metal,Funk Metal,Rap Rock,Experimental Hip Hop","3,1,1,1,2,1"
+Nu Jazz,"Wonky,Jazz Fusion,Glitch Hop,IDM,Jazzstep,Electronic,Avant-Garde Jazz","1,2,1,2,1,1,1"
+Avant-Folk,"Psychedelic Folk,Chamber Folk,Singer-Songwriter,Drone","2,2,1,1"
+Bitpop,Synthpop,1
+Yacht Rock,"Jazz-Rock,Pop Rock","2,2"
+Post-Industrial,"Electronic,Experimental,House,Progressive Electronic,Ambient Pop,Experimental Rock,Art Pop,Art Rock","2,2,1,1,1,1,1,1"
+Death Metal,"Technical Death Metal,Progressive Metal,Thrash Metal,Black Metal","3,3,1,1"
+Horrorcore,"Industrial Hip Hop,Experimental Hip Hop,East Coast Hip Hop","1,1,1"
+Pagan Black Metal,"Atmospheric Black Metal,Progressive Metal,Folk Metal,Black Metal","4,1,2,1"
+Acappella,"Art Pop,Experimental","1,1"
+Video Game Music,"Ambient,Sequencer & Tracker,Acid Jazz,Lounge,Jazz-Funk,Shibuya-kei,Picopop","2,1,1,1,1,1,1"
+Big Beat,"Breakbeat,Neo-Psychedelia","2,1"
+Progressive Folk,"Psychedelic Folk,Freak Folk,Chamber Folk,Avant-Folk,Singer-Songwriter,Free Folk","1,1,1,1,1,1"
+Freak Folk,"Progressive Folk,Psychedelic Folk,Caribbean Folk Music,Experimental Rock","1,3,1,1"
+Folktronica,"Neo-Psychedelia,Psychedelic Pop,IDM,Downtempo,Indietronica,Chamber Pop,Art Pop,Psychedelic Pop,Indietronica","1,1,1,1,1,1,1,1,1"
+Mid-School Hip Hop,"East Coast Hip Hop,Hardcore Hip Hop,Boom Bap","4,2,1"
+Ambient Pop,"Dream Pop,Post-Rock,Glitch Pop,Singer-Songwriter,Avant-Folk,Experimental,Electronic,Alt-Pop,Film Score,Art Pop,Synthpop,Tech House","3,1,1,1,1,1,5,1,1,1,1,1"
+Progressive Electronic,"Neo-Psychedelia,Space Ambient,Film Score,Ambient,Progressive Rock,Krautrock","1,1,2,2,1,1"
+Drone,"Post-Rock,Psychedelic Folk,Avant-Folk,Minimalism,Ambient,Free Folk,Ritual Ambient,Noise,Electronic","1,1,2,1,2,2,1,1,1"
+Swamp Rock,Blues Rock,1
+Horrorcore,"Industrial Hip Hop,West Coast Hip Hop,Hardcore Hip Hop,Memphis Rap,Southern Hip Hop","3,1,1,2,2"
+Chipmunk Soul,East Coast Hip Hop,1
+Midwest Emo,"Indie Rock,Post-Hardcore,Alternative Rock,Emo,Math Rock,Indie Pop,Pop Punk","2,1,1,1,1,1,1"
+Blue-Eyed Soul,"Pop Rock,Pop Soul,Baroque Pop,Country Soul,New Wave","1,1,1,1,1"
+Pop Soul,"Blue-Eyed Soul,Pop Rock,Soul,Rhythm & Blues,Pop Rock","1,1,1,1,1"
+Piano Rock,"Singer-Songwriter,Chamber Pop,Dark Cabaret,Pop Rock,Singer-Songwriter,Art Pop,Pop Rock,Indie Pop","11,1,1,2,1,1,2,1"
+Emo-Pop,"Pop Punk,Post-Hardcore,Power Pop,Alternative Rock,Indie Rock","3,1,1,1,1"
+Pop Punk,"Emo-Pop,Post-Hardcore,Power Pop,Indie Rock,Skate Punk,Punk Rock,Pop Rock,Alternative Rock,Post-Hardcore","3,1,1,1,2,2,1,1,1"
+Television Music,"Dark Jazz,Jazz","1,1"
+Dark Jazz,"Television Music,Film Score","1,1"
+Rhythm & Blues,"Soul,Pop Soul,Vocal Jazz,Soul,Rock & Roll,Soul Jazz","2,1,1,1,1,1"
+Cool Jazz,,
+Americana,"Singer-Songwriter,Contemporary Folk,Alt-Country,Indie Folk,Singer-Songwriter,Alt-Country,Country,Folk Rock,Country Rock","6,5,2,2,4,4,1,1,1"
+Canterbury Scene,"Art Rock,Jazz-Rock,Jazz Fusion,Progressive Rock,Space Rock,Psychedelic Rock,Experimental Rock,Singer-Songwriter,Psychedelic Pop","2,2,1,2,2,1,1,1,1"
+Black Metal,"Thrash Metal,Atmospheric Black Metal,Avant-Garde Metal,Viking Metal,Death Metal","4,3,2,1,1"
+Third Stream,"Modal Jazz,Experimental Big Band,Avant-Garde Jazz","1,1,1"
+Atmospheric Sludge Metal,"Post-Metal,Sludge Metal,Post-Rock,Gothic Metal,Doom Metal","12,3,1,1,1"
+Groove Metal,"Thrash Metal,Nu Metal,Alternative Metal,Progressive Metal,Industrial Metal","4,1,1,1,1"
+No Wave,"Noise Rock,Totalism,Experimental Rock,Industrial Rock","3,1,1,2"
+Totalism,"No Wave,Noise Rock,Experimental Rock,Experimental Rock,Math Rock","1,1,1,1,1"
+UKBass,"Wonky,Progressive Electronic,IDM,Future Garage","1,1,1,1"
+Blackgaze,"Shoegaze,Post-Metal,Atmospheric Black Metal,Post-Metal,Post-Punk","2,2,1,1,1"
+Post-Grunge,"Alternative Rock,Hard Rock,Acoustic Rock,Hard Rock,Pop Rock","7,3,1,1,1"
+Experimental,"Electronic,Post-Industrial,Singer-Songwriter,Ambient,Glitch Pop","1,4,2,1,1"
+Post-Industrial,"Experimental,Electronic,Electroclash,Neo-Psychedelia,Art Pop,Electronic,Experimental,Singer-Songwriter,Electro-Industrial,Ambient,Post-Punk,Latin Electronic,Noise,Industrial,Industrial,Art Pop,Electropop,Dark Ambient,Industrial Rock,Synth Punk,Experimental Rock","4,4,1,1,1,6,5,2,1,1,2,1,1,1,1,1,1,1,1,1,1"
+Jangle Pop,"Indie Pop,Alternative Rock,Twee Pop,Indie Pop,Neo-Psychedelia,Post-Punk,Power Pop,Indie Rock,Indie Surf,Paisley Underground,Dream Pop","2,3,2,1,1,1,2,1,1,1,1"
+Electroacoustic,"Ambient,Drone,Tape Music","3,2,1"
+Electroclash,Post-Industrial,1
+Minimalism,"Modern Classical,Progressive Electronic,Electronic,Film Score,Ambient,Chamber Music,Indeterminacy","1,1,1,1,1,1,1"
+Dreampunk,"Ambient,Downtempo","2,1"
+Neoclassical Darkwave,"Avant-Folk,Death Industrial,Neo-Medieval Folk","1,1,1"
+Instrumental Hip Hop,"Jazz Rap,Glitch Hop,Wonky,Experimental Hip Hop,Southern Hip Hop,Wonky","2,1,1,2,1,1"
+Funk Rock,"Contemporary R&B,Pop Rock,Alternative Rock,P-Funk,Neo-Psychedelia,Shibuya-kei,Funk Metal,Experimental Rock","1,1,1,1,1,1,1,1"
+Psychedelic Folk,"Ambient,Psychedelic Pop,Singer-Songwriter,Psychedelic Rock,Indie Folk,Lo-Fi/Slacker Rock,Avant-Folk","2,3,4,1,2,1,2"
+Modern Classical,"Post-Rock,Breakcore,Drilland Bass,Minimalism,Ambient,Electronic,Symphony,Chamber Music,Post-Minimalism,Film Score,Cinematic Classical,Orchestral","2,1,1,1,3,1,1,1,1,4,2,1"
+Bossanova,Samba-jazz,1
+Samba-jazz,Bossanova,1
+Microhouse,"IDM,Deep House,Ambient House,Minimal Techno,Tech House","1,1,1,1,1"
+Piano Blues,"Singer-Songwriter,Vocal Jazz","3,1"
+Symphonic Black Metal,"Black Metal,Progressive Metal,Gothic Metal","2,1,1"
+Black Metal,"Symphonic Black Metal,Death Metal,Avant-Garde Metal,Psychedelic Rock,Atmospheric Black Metal,Psychedelic Rock,Progressive Metal,Folk Metal,Pagan Black Metal,Chamber Music,Opera","2,1,3,1,3,1,2,1,1,1,1"
+Hypnagogic Pop,"Psychedelic Pop,Lo-Fi/Slacker Rock,Bedroom Pop,Synthpop,Minimal Synth,Neo-Soul","3,1,2,1,1,1"
+Death Industrial,"Neoclassical Darkwave,Dark Ambient","1,1"
+Film Score,"Psychedelic Pop,Pop Rock,Film Soundtrack,Jazz Fusion,Jazz-Rock,Ambient Pop,Dream Pop,Minimalism,Progressive Rock,Neo-Psychedelia,Ambient,Progressive Electronic","1,1,1,1,1,1,1,1,1,1,1,2"
+Folk Pop,"Singer-Songwriter,Indie Pop,Power Pop,Folk Rock,Contemporary Folk,Indie Rock,Indie Folk,Acoustic Rock","8,1,1,2,2,1,1,1"
+Stoner Rock,"Alternative Rock,Stoner Metal,Sludge Metal,Heavy Psych,Stoner Metal","1,4,1,1,1"
+Film Soundtrack,"Chicago Soul,Funk,West Coast Hip Hop,Psychedelic Soul,Pop Rock,Art Pop,Country","1,1,1,1,1,1,1"
+Chicago Soul,"Film Soundtrack,Funk","1,1"
+Alternative Dance,"Synthpop,New Wave,New Wave,Pop Rock,Indietronica,Indie Rock,Indie Pop,Dance-Pop,New Rave,Alternative Rock,Baggy/Madchester,Art Pop,Indie Rock,Dance-Punk,New Rave,Pop Rock,Electro-Industrial,Electroclash","2,2,1,2,2,3,1,1,1,1,1,1,2,1,3,1,1,1"
+Death Metal,"Black Metal,Progressive Metal,Thrash Metal,Brutal Death Metal,Goregrind,Death Doom Metal,Symphonic Metal,Technical Death Metal","1,3,1,1,1,1,1,1"
+Anti-Folk,"Folk Punk,Singer-Songwriter,Chamber Pop,Indie Folk,Lo-Fi/Slacker Rock,Singer-Songwriter","2,2,1,1,1,1"
+Thrash Metal,"Groove Metal,Black Metal,Death Metal,Speed Metal,Heavy Metal","4,4,1,1,1"
+Breakcore,"Drilland Bass,Modern Classical,Jungle,Dark Ambient","1,1,1,1"
+Heartland Rock,"Pop Rock,Singer-Songwriter,Rock,New Wave,Indie Rock,Pub Rock,Singer-Songwriter","4,2,1,1,1,1,1"
+MPB,"Samba,Singer-Songwriter,Samba-rock,Chamber Pop,Jazz Pop,Psychedelic Pop","1,2,1,1,1,1"
+Hypnagogic Pop,"Neo-Psychedelia,Psychedelic Pop,Chillwave,Synthpop,Art Pop,Synthpop","1,2,1,1,1,2"
+Sludge Metal,"Progressive Metal,Atmospheric Sludge Metal,Hardcore Punk,Industrial Metal,Drone Metal,Stoner Metal,Stoner Rock,Crust Punk","1,3,1,1,1,2,1,1"
+Emo Rap,"Alternative R&B,Cloud Rap,Alternative R&B,Pop Rap,Trap,Pop Rap,Trap","2,2,2,1,1,1,1"
+Ambient Techno,"IDM,Ambient,Breakbeat,Glitch,Microhouse,Dub Techno","4,2,1,1,1,1"
+Pop,"Singer-Songwriter,Pop Rock,Pop Reggae,Contemporary R&B,Synthpop,Europop,Art Pop,Downtempo","2,1,1,3,1,1,1,1"
+Turntable Music,"Ambient,Sound Collage,Plunderphonics,Musiqueconcrète,Dark Ambient,Drone,Sound Collage,Dark Ambient,Noise,Noise,Glitch","1,2,1,1,1,1,2,2,1,1,1"
+Jazz-Rock,"Canterbury Scene,Jazz Fusion,Jazz Fusion,Film Score,Experimental Rock,Psychedelic Rock,Avant-Garde Jazz,Avant-Prog,Neo-Psychedelia,Experimental Rock,Avant-Prog,Progressive Rock,Zeuhl","2,1,5,1,3,2,1,1,1,1,1,1,1"
+Space Age Pop,Progressive Electronic,1
+Progressive Electronic,"Space Age Pop,Post-Industrial,Space Ambient,Minimalism,Electronic,Ambient,UKBass,IDM,Krautrock,Krautrock","1,1,2,1,3,2,1,1,3,1"
+Funk Metal,"Alternative Metal,Avant-Garde Metal,Nu Metal,Alternative Rock,Funk Rock,Experimental Rock","3,1,1,1,1,1"
+Funk,"Psychedelic Soul,Acid Jazz,Soul,Contemporary R&B,Pop Rock","3,2,2,1,1"
+Synth Funk,Alternative R&B,1
+French Pop,"Art Pop,Chamber Folk,Chanson","1,1,1"
+Freakbeat,"Mod,Pop Rock","2,1"
+Mod,"Freakbeat,Pop Rock,Pop Rock,Psychedelic Rock,Psychedelic Pop,Garage Rock","2,2,1,1,1,1"
+Tape Music,"Ambient,Minimalism,Electroacoustic","4,4,1"
+Minimalism,"Tape Music,Ambient,Drone","4,5,1"
+Country,"Country Rock,Singer-Songwriter,Folk Rock,Singer-Songwriter,Contemporary Folk,Americana,Film Soundtrack,Rockabilly","3,2,1,2,2,4,1,1"
+Pub Rock,"New Wave,Indie Rock,Heartland Rock","1,1,1"
+Alt-Country,"Singer-Songwriter,Americana,Contemporary Folk,Gothic Country,Dream Pop,Neo-Psychedelia,Country Soul,Progressive Country,Indie Pop,Synthpop","4,2,1,2,2,1,1,1,1,1"
+Ethereal Wave,"Gothic Rock,Post-Punk,Dream Pop,Electronic,Chillwave,Darkwave,Indietronica","2,1,2,1,1,1,1"
+Speed Metal,Thrash Metal,2
+Caribbean Folk Music,"Freak Folk,Psychedelic Folk","1,1"
+Wonky,"IDM,Glitch Hop,Instrumental Hip Hop","1,1,1"
+Sophisti-Pop,"Art Pop,Pop Rock,New Romantic,Jazz Pop,Smooth Soul,Bedroom Pop,Alternative R&B","4,2,1,1,2,1,1"
+Cloud Rap,"Alternative R&B,Emo Rap,Trap,Pop Rap","4,2,2,1"
+Alt-Country,"Country Rock,Singer-Songwriter,Indie Rock,Roots Rock,Alternative Rock,Pop Rock,Americana,Indie Folk,Contemporary Folk,Folk Rock","2,5,2,1,1,2,4,1,2,1"
+Trip Hop,"Electronic,Alternative Rock,Shoegaze","1,1,1"
+Afrobeat,,
+Berlin School,Space Ambient,1
+Skate Punk,"Hardcore Punk,Pop Punk,Melodic Hardcore,Punk Rock","2,5,4,2"
+Vaporwave,Plunderphonics,2
+Melodic Black Metal,,
+Dark Cabaret,"Singer-Songwriter,Piano Rock,Vocal Jazz,Experimental Rock","4,1,1,1"
+Chicago Soul,"Funk,Soul","2,1"
+Dubstep,Future Garage,1
+Future Garage,"Dubstep,Progressive Breaks,UKBass","1,1,1"
+Folktronica,"IDM,Sound Collage,Experimental,Neo-Psychedelia,Psychedelic Folk","1,1,1,1,1"
+G-Funk,"West Coast Hip Hop,Gangsta Rap","1,1"
+Neue Deutsche Härte,Industrial Metal,3
+Free Jazz,"Spiritual Jazz,Avant-Garde Jazz","4,1"
+Spiritual Jazz,"Free Jazz,Jazz Fusion,Afro-Jazz","4,1,1"
+Brutal Death Metal,Technical Death Metal,2
+Technical Death Metal,"Brutal Death Metal,Progressive Metal,Avant-Garde Metal,Death Metal","2,1,1,1"
+Roots Rock,"Folk Rock,Rock,Alt-Country,Country Rock,Singer-Songwriter,Pop Rock,Folk Rock,Country Rock,Piano Rock,Singer-Songwriter","1,2,1,1,2,3,2,1,1,1"
+Industrial,"Minimal Synth,Free Improvisation,Post-Industrial,Post-Punk","1,1,1,1"
+Mod,Beat Music,1
+Beat Music,Mod,1
+Neoclassical New Age,,
+Jazz-Funk,"Jazz Fusion,Avant-Garde Jazz,Psychedelic Soul,Neo-Soul,Video Game Music,Acid Jazz,Lounge","2,1,1,1,1,1,1"
+Hardcore Breaks,"UKBass,Footwork,Footwork Jungle","1,1,1"
+UKBass,"Hardcore Breaks,Footwork,Footwork Jungle,Deconstructed Club,Alternative R&B,Footwork","1,1,1,2,1,1"
+Footwork,"Hardcore Breaks,UKBass,Footwork Jungle","1,1,1"
+Footwork Jungle,"Hardcore Breaks,UKBass,Footwork","1,1,1"
+Epic Doom Metal,Traditional Doom Metal,2
+Traditional Doom Metal,"Epic Doom Metal,Heavy Psych","2,1"
+Roots Reggae,,
+Piano Rock,"Pop Rock,Soft Rock,Singer-Songwriter,Roots Rock,Alternative Rock","6,1,3,1,1"
+Tropicália,"Psychedelic Rock,Psychedelic Pop","2,2"
+Latin Rock,,
+Space Ambient,Progressive Electronic,2
+AOR,Hard Rock,2
+Coldwave,Post-Punk,1
+Emo Rap,"Alternative R&B,Trap,Pop Rap","1,1,1"
+Deep Soul,Southern Soul,3
+Southern Soul,Deep Soul,3
+Avant-Garde Metal,"Technical Death Metal,Experimental Rock,Funk Metal,Progressive Metal,Funk Metal,Symphonic Metal,Black Metal,Atmospheric Black Metal,Ambient,Alternative Metal,Thrash Metal","2,3,1,5,1,2,2,1,1,1,1"
+Nu Jazz,"Jazz Fusion,Neo-Soul,Funktronica","1,1,1"
+Deconstructed Club,"Glitch Hop,Experimental Hip Hop,UKBass,Electro-Industrial","1,1,2,1"
+Soncubano,Bolero,1
+Bolero,Soncubano,1
+Progressive Pop,"Art Pop,Experimental,Ambient Pop,Neo-Psychedelia,Indie Pop,Pop Rock,Jazz Pop,Jazz Fusion,Psychedelic Pop,Progressive Rock","5,1,1,1,2,3,1,1,2,1"
+Industrial Metal,"Sludge Metal,Groove Metal,Industrial Rock","1,1,2"
+Chillwave,"Synthpop,Hypnagogic Pop,Alternative R&B","4,1,1"
+P-Funk,Funk Rock,1
+Rock,"Roots Rock,Singer-Songwriter,Blues Rock,Pop Rock,Heartland Rock","2,1,2,1,1"
+Blue-Eyed Soul,"Singer-Songwriter,Soft Rock,Pop Soul","1,1,1"
+J-Rock,"Noise Pop,J-Pop,Math Rock,Art Pop,Noise Pop,Alternative Rock,Dream Pop","2,1,2,1,1,1,1"
+J-Pop,"Noise Pop,J-Rock","1,1"
+Funk Metal,"Experimental Rock,Avant-Garde Metal,Funk Rock,Alternative Rock,Hard Rock","1,1,1,1,1"
+Avant-Garde Metal,"Heavy Metal,Black Metal,Psychedelic Rock,Experimental Rock,Post-Metal,Progressive Metal,Spirituals,Technical Death Metal,Chamber Music,Opera,Noise Rock","1,3,1,1,1,2,1,1,1,1,1"
+Pop Soul,"Adult Contemporary,Pop Rap,Blue-Eyed Soul,Contemporary R&B,Singer-Songwriter,Progressive Pop","2,1,1,1,1,1"
+Adult Contemporary,Pop Soul,2
+Grindcore,Powerviolence,3
+Powerviolence,Grindcore,3
+Melodic Death Metal,"Progressive Metal,Power Metal,Alternative Metal","1,6,1"
+Punk Blues,"Psychobilly,Post-Punk,Singer-Songwriter,Folk Rock,Art Rock,Blues Rock","1,5,2,1,1,1"
+Psychobilly,Punk Blues,1
+Punk Blues,"Art Punk,Noise Rock,Post-Punk","2,2,1"
+Emoviolence,,
+Christmas Music,"Cool Jazz,Television Music,Brill Building,Girl Group","1,1,1,1"
+Television Music,"Christmas Music,Cool Jazz,Instrumental Hip Hop,Ambient","1,1,1,1"
+Horror Punk,Hardcore Punk,1
+Metalcore,"Post-Hardcore,Mathcore,Progressive Metal,Industrial Metal","2,2,1,1"
+Skate Punk,"Punk Rock,Pop Punk","3,2"
+Cowpunk,Alternative Rock,2
+Vocal Jazz,"Singer-Songwriter,Piano Blues,Standards,Dark Cabaret,Jazz Pop","2,1,2,1,1"
+Slowcore,"Singer-Songwriter,Contemporary Folk,Contemporary Folk,Singer-Songwriter,Indie Folk,Dream Pop","5,2,3,3,1,1"
+UKGarage,"UKHip Hop,Deep House","1,1"
+UKHip Hop,"UKGarage,Industrial Hip Hop,Electropop,Political Hip Hop,Grime","1,1,1,1,1"
+Sunshine Pop,"Pop Rock,Vocal Surf","3,1"
+Spoken Word,"Psychedelic Rock,Garage Rock","1,1"
+Minimal Techno,Tech House,1
+Tech House,"Minimal Techno,Ambient Pop,Microhouse","1,1,1"
+Shibuya-kei,"Indietronica,Neo-Psychedelia,Jazz Pop","1,1,1"
+Flamenco Pop,"Flamenconuevo,Art Pop","1,1"
+Flamenconuevo,"Flamenco Pop,Art Pop","1,1"
+Industrial Metal,"Industrial Rock,Neue Deutsche Härte,Metalcore,Groove Metal","3,3,1,1"
+Country Pop,"Singer-Songwriter,Pop Rock","1,2"
+Americana,"Country,Singer-Songwriter","4,1"
+Sound Collage,"Experimental Hip Hop,Glitch Hop,Turntable Music,Plunderphonics,Musiqueconcrète,Neo-Soul,Experimental Rock,Dark Ambient,Noise,Industrial","1,1,2,1,2,1,1,1,1,1"
+Atmospheric Drumand Bass,,
+Southern Rock,"Jam Band,Blues Rock,Garage Rock Revival,Hard Rock","1,4,1,1"
+Breakbeat,"Big Beat,IDM,Techno","2,1,1"
+Boogie Rock,Psychedelic Pop,1
+Dark Ambient,"Drone Metal,Drone,Breakcore,Jungle,Sound Collage,Turntable Music,Noise,Noise,Sound Collage,Glitch","1,1,1,1,1,2,1,1,1,1"
+Zeuhl,Jazz-Rock,1
+Emo-Pop,"Pop Punk,Pop Rock,Progressive Rock,Alternative Rock,Alternative Rock,Midwest Emo","7,1,1,1,1,1"
+Sophisti-Pop,"Alternative R&B,Smooth Soul,Singer-Songwriter","1,2,2"
+Avant-Prog,"Experimental Rock,Jazz-Rock,Jazz-Rock,Experimental Rock","2,1,1,1"
+Folk Metal,"Atmospheric Black Metal,Black Metal,Pagan Black Metal,Viking Metal,Power Metal","1,1,2,1,1"
+Atmospheric Black Metal,"Folk Metal,Black Metal,Depressive Black Metal","1,3,1"
+Boom Bap,East Coast Hip Hop,2
+Darkwave,"Gothic Rock,Neoclassical Darkwave,Ethereal Wave,Post-Punk","1,1,1,1"
+Vocal Jazz,"Soul,Rhythm & Blues,Cool Jazz,Standards","3,1,1,1"
+Soul,"Vocal Jazz,Rhythm & Blues,Funk,Psychedelic Soul,Rhythm & Blues,Soul Blues,Chicago Soul","3,1,2,1,1,1,1"
+New Romantic,"Synthpop,New Wave,Sophisti-Pop","6,2,1"
+Rap Metal,"Nu Metal,Rap Rock","3,2"
+Symphonic Rock,"Pop Rock,Progressive Pop,Neo-Psychedelia","1,1,1"
+Minimal Wave,"Post-Punk,Indie Pop,Minimal Synth","1,1,1"
+Space Rock Revival,"Neo-Psychedelia,Noise Pop,Dream Pop,Space Rock,Slowcore,Shoegaze,Post-Rock,Neo-Psychedelia,Experimental Rock","5,1,2,4,1,3,1,1,1"
+Glam Punk,"Glam Rock,Proto-Punk","1,1"
+Standards,Vocal Jazz,2
+Glitch,"Ambient Techno,Microhouse,Glitch Pop,Ambient","1,1,1,1"
+Vaportrap,,
+Harsh Noise,,
+Witch House,"Synthpop,Electropop","1,1"
+New Romantic,"Synthpop,New Wave","3,2"
+Neofolk,"Gothic Rock,Avant-Folk","1,1"
+Synth Punk,"Experimental Rock,Electro-Industrial,Synthpop,Neo-Psychedelia,Experimental Rock,Neue Deutsche Welle,EBM","1,1,1,1,1,1,1"
+Rock & Roll,"Rhythm & Blues,Garage Rock,Pop Rock,Rockabilly","1,1,1,1"
+Samba,MPB,1
+Gothic Metal,"Doom Metal,Alternative Metal,Alternative Rock","1,1,1"
+Modern Classical,"Third Stream,Orchestral","1,1"
+Drill,Gangsta Rap,1
+Grime,UKHip Hop,1
+Viking Metal,,
+Space Rock,"Neo-Psychedelia,Dream Pop,Space Rock Revival,Canterbury Scene,Shoegaze,Stoner Rock,Krautrock","3,2,4,2,1,1,1"
+Afro-Jazz,Spiritual Jazz,1
+Dub Techno,"Ambient Dub,Ambient Techno","2,1"
+Ambient Dub,"Dub Techno,Ambient House,Dark Ambient,Ambient Techno","2,1,1,1"
+Technical Thrash Metal,,
+Death Industrial,Neoclassical Darkwave,1
+Neoclassical Darkwave,"Death Industrial,Darkwave","1,1"
+Film Score,"Spaghetti Western,Cool Jazz,Electronic,New Age,Dark Jazz,Ambient,Cinematic Classical,Orchestral,Pop Rock,Modern Classical,Synthwave","2,1,2,1,1,3,4,3,1,4,1"
+Spaghetti Western,"Film Score,Spoken Word,Garage Rock","2,1,1"
+Deep House,"UKGarage,Microhouse,House","1,1,1"
+Soul Blues,"Blues Rock,Rhythm & Blues,Soul","1,1,1"
+Samba-rock,"MPB,Samba Soul,MPB","1,1,1"
+Dark Folk,,
+Speed Metal,"NWOBHM,Heavy Metal,Power Metal,Thrash Metal","2,2,2,1"
+British Folk Rock,"Blues Rock,Singer-Songwriter","1,1"
+Jazz Pop,"Art Pop,Chamber Pop,Singer-Songwriter,Shibuya-kei,Progressive Pop,Art Pop,Jazz Fusion,Sophisti-Pop,MPB,City Pop,New Music","1,2,1,1,1,1,1,1,1,1,1"
+Power Metal,"Rock Opera,Heavy Metal,USPower Metal","1,1,1"
+Death Doom Metal,"Doom Metal,Melodic Black Metal,Gothic Metal","2,1,1"
+Noise,"Drone,Industrial,Post-Industrial,Post-Metal,Sound Collage,Dark Ambient,Turntable Music,Glitch","1,1,1,1,1,1,1,1"
+European Free Jazz,,
+Drilland Bass,"IDM,Drumand Bass","2,1"
+Heavy Psych,"Blues Rock,Acid Rock,Stoner Rock,Stoner Metal,Traditional Doom Metal,Hard Rock","1,1,1,1,1,1"
+Electro-Industrial,"Post-Industrial,Industrial Rock,Synth Punk,Electropop,Electroclash,New Rave,Alternative Dance","1,2,1,1,1,1,1"
+British Rhythm & Blues,Blues Rock,3
+Folk Punk,"Indie Rock,Indie Folk","2,1"
+Bedroom Pop,"Neo-Soul,Contemporary R&B,Alt-Pop","1,1,1"
+Canterbury Scene,"Psychedelic Rock,Space Rock,Rockin Opposition","2,1,1"
+D-Beat,,
+Jazz,"Television Music,Instrumental Hip Hop","1,1"
+Djent,Progressive Metal,4
+Euro House,Dance-Pop,1
+Garage Punk,"Psychedelic Rock,Noise Rock","1,1"
+Drumless,"East Coast Hip Hop,Hardcore Hip Hop,Boom Bap,Abstract Hip Hop,Experimental Hip Hop,Abstract Hip Hop,East Coast Hip Hop","3,1,1,2,1,1,1"
+Gothic Country,Alt-Country,2
+Emocore,,
+Groove Metal,"Thrash Metal,Progressive Metal,Industrial Metal","2,1,1"
+Digital Hardcore,,
+New Jack Swing,"Pop,Contemporary R&B,Dance-Pop","1,1,1"
+Sound Collage,"Folktronica,Psychedelic Pop,Experimental,Dark Ambient,Drone,Turntable Music,Noise,Dark Ambient,Glitch","1,1,1,1,1,2,1,1,1"
+Tech House,"Microhouse,Art Pop","1,1"
+Microhouse,"Tech House,Glitch,Ambient Techno","1,1,1"
+Epic Collage,"IDM,Deconstructed Club","1,1"
+Experimental Big Band,"Third Stream,Avant-Garde Jazz","1,1"
+Techno,Progressive House,1
+Progressive House,Techno,1
+Gothic Country,"Folk Rock,Singer-Songwriter,Dark Folk","1,1,1"
+Dark Jazz,,
+Neo-Prog,,
+Celtic Rock,"Celtic Punk,Folk Rock","1,1"
+New Rave,"Alternative Dance,Indie Rock","1,1"
+Screamo,Post-Hardcore,2
+Darkwave,"Synthpop,Ethereal Wave,Gothic Rock,Art Pop,Minimal Synth","1,1,1,1,1"
+2Tone,,
+New Age,"Progressive Rock,Celtic New Age,Film Score,Ambient","1,1,1,1"
+Celtic New Age,"Progressive Rock,New Age","1,1"
+Symphonic Rock,"Pop Rock,Progressive Pop,Art Rock","2,2,2"
+Industrial,"Industrial Rock,Experimental Rock,Experimental Rock,Post-Punk,Noise,Post-Industrial,Sound Collage,Noise Rock","2,1,1,1,1,1,1,1"
+Comedy Rock,"Art Rock,Experimental Rock,Musical Parody,Satire,Rock Opera","1,2,1,1,1"
+Third Wave Ska,"Alternative Rock,Ska Punk,Pop Rock,Ska Punk","2,1,1,1"
+Ska Punk,"Alternative Rock,Third Wave Ska","1,1"
+Grunge,"Alternative Metal,Alternative Rock,Post-Grunge,Alternative Rock,Hard Rock","2,2,1,1,1"
+Doom Metal,"Gothic Rock,Post-Metal,Stoner Metal,Gothic Metal","1,1,2,2"
+Funky House,Alternative R&B,1
+Dark Ambient,"Death Industrial,Ambient Dub,Drone,Turntable Music,Sound Collage,Electronic,Post-Industrial","1,1,1,1,1,1,1"
+Dirty South,"Gangsta Rap,Southern Hip Hop","1,1"
+Musiqueconcrète,"Sound Collage,Turntable Music,Plunderphonics,Experimental Rock,IDM,Glitch","2,1,1,1,1,1"
+Sequencer & Tracker,"Video Game Music,Utopian Virtual","1,1"
+Utopian Virtual,Sequencer & Tracker,1
+New Rave,"Synthpop,Electropop,Indie Pop,Dance-Punk,Indietronica,Indie Rock,Alternative Dance,Electro-Industrial,Electroclash,Indie Rock","1,1,1,2,1,2,3,1,1,1"
+Nu-Disco,Electro-Disco,1
+Electro-Disco,"Nu-Disco,Synthpop","1,1"
+K-Pop,"Dance-Pop,Future Bass,City Pop,Pop Rap","2,1,1,1"
+Future Bass,"K-Pop,Dance-Pop,Purple Sound,Wonky","1,1,1,1"
+Cowboy,,
+Krautrock,"Art Pop,Indie Pop,Electronic,Psychedelic Rock,Ambient,Progressive Electronic,Progressive Electronic,Ambient","1,1,1,1,1,1,1,1"
+J-Rock,"Post-Hardcore,Alternative Rock","1,1"
+Jam Band,"Southern Rock,Blues Rock,Psychedelic Rock","1,1,1"
+Indie Surf,"Indie Pop,Jangle Pop,Indie Rock,Surf Punk,Dream Pop,Indie Rock,Indie Pop,Jangle Pop,Bedroom Pop,Post-Punk","5,1,2,1,3,1,2,1,1,2"
+Chillwave,"Ethereal Wave,Electronic,Synthpop","1,1,1"
+British Folk Rock,"Folk Rock,Contemporary Folk,Folk Baroque","1,1,1"
+Psychobilly,Garage Punk,1
+Garage Punk,"Psychobilly,Indie Rock,Psychedelic Rock,Garage Rock Revival,Noise Rock,Garage Rock,Post-Punk","1,1,1,1,1,1,1"
+Southern Rock,"Blues Rock,Alternative Rock,Hard Rock,Indie Rock","1,1,1,1"
+Britpop,"Alternative Rock,Pop Rock,Dream Pop","2,1,1"
+New Orleans R&B,"Psychedelic Rock,Psychedelic Soul","1,1"
+House,Deep House,1
+American Primitivism,,
+Symphonic Metal,"Progressive Metal,Avant-Garde Metal,Death Metal","2,2,1"
+Breakbeat,Ambient Techno,1
+Southern Soul,Smooth Soul,1
+Surf Punk,"Indie Rock,Indie Surf,Punk Rock","1,1,1"
+Mod Revival,"New Wave,Power Pop,Post-Punk,Punk Rock","3,1,1,1"
+Melodic Hardcore,"Skate Punk,Punk Rock","4,3"
+City Pop,"K-Pop,Dance-Pop","1,1"
+Free Improvisation,"Experimental Rock,Psychedelic Rock,Industrial","1,1,1"
+Standards,"Vocal Jazz,Cool Jazz","1,1"
+Drone Metal,"Sludge Metal,Avant-Garde Jazz,Shoegaze,Post-Metal,Power Electronics","1,1,1,1,1"
+Ambient House,Ambient Dub,1
+Mathcore,Metalcore,2
+Minimal Techno,"Ambient Techno,Ambient,Microhouse","2,2,1"
+Europop,,
+Turntable Music,"British Dance Band,Ambient","1,3"
+British Dance Band,"Turntable Music,Ambient","1,1"
+Deathgrind,,
+Brutal Death Metal,Death Metal,1
+Deathrock,,
+Heavy Psych,"Psychedelic Rock,Acid Rock,Progressive Rock,Stoner Rock","1,1,1,1"
+Sasscore,"Mathcore,Post-Hardcore","2,1"
+British Blues,Blues Rock,2
+Dub,Roots Reggae,1
+Roots Reggae,Dub,1
+Electric Texas Blues,Blues Rock,2
+Mobb Music,"Gangsta Rap,West Coast Hip Hop","1,1"
+Black'n'Roll,Hardcore Punk,1
+Sunshine Pop,"Baroque Pop,Psychedelic Pop,Pop Rock","1,1,1"
+Glam Metal,"Hard Rock,Heavy Metal,Hard Rock","2,2,1"
+Power Metal,"Melodic Death Metal,Symphonic Metal,Speed Metal,Folk Metal","6,5,2,1"
+Technical Thrash Metal,"Progressive Metal,Thrash Metal","1,3"
+Glitch,"Ambient,Microsound,IDM,Indietronica,Musiqueconcrète,Noise,Sound Collage,Dark Ambient,Turntable Music","2,1,2,1,1,1,1,1,1"
+Celtic Punk,"Celtic Rock,Folk Rock","1,1"
+Comedy Rock,"Rock Opera,Acoustic Rock,Hard Rock,Film Soundtrack","1,2,1,1"
+Breakbeat Hardcore,,
+Southern Metal,Stoner Metal,1
+Jazzstep,Nu Jazz,1
+Samba Soul,"Samba-rock,MPB","1,1"
+MPB,"Samba Soul,Samba-rock,Samba-rock,Funk","1,1,1,1"
+Funeral Doom Metal,,
+Space Rock,"Canterbury Scene,Psychedelic Rock","1,2"
+Dirty South,"Trap,Southern Hip Hop,Gangsta Rap,Southern Hip Hop,Conscious Hip Hop,Hardcore Hip Hop","1,1,1,2,1,1"
+Goregrind,Death Metal,1
+Christian Rock,"Post-Rock,Shoegaze","1,1"
+Psychedelia,"East Coast Hip Hop,Abstract Hip Hop,Experimental Hip Hop","1,1,1"
+Footwork,"IDM,UKBass","1,1"
+Shibuya-kei,"Neo-Psychedelia,Funk Rock,Indietronica,Art Pop,Video Game Music,Picopop","1,1,1,1,1,1"
+Hi-NRG,"Synthpop,Dance-Pop","1,1"
+Hip House,East Coast Hip Hop,1
+Big Band,Progressive Big Band,1
+Progressive Big Band,Big Band,1
+Horror Punk,Hardcore Punk,1
+Mexican Folk Music,Ranchera,1
+Ranchera,Mexican Folk Music,1
+Symphonic Metal,Power Metal,5
+Acoustic Rock,"Singer-Songwriter,Film Soundtrack","2,1"
+Neo-Medieval Folk,Neoclassical Darkwave,1
+Glam Metal,"Heavy Metal,Hard Rock","2,2"
+Baggy/Madchester,Alternative Rock,1
+Latin Electronic,Post-Industrial,1
+Screamo,"Emoviolence,Post-Hardcore,Post-Rock","1,3,1"
+Emoviolence,Screamo,1
+Mashup,"Pop,Musical Comedy,Plunderphonics","1,1,1"
+Musical Comedy,"Mashup,Pop","1,1"
+Musical Comedy,"Synthpop,Film Soundtrack","1,1"
+Vaporwave,Glitch Pop,1
+Soul Jazz,"Soul,Rhythm & Blues","1,1"
+Symphonic Black Metal,Atmospheric Black Metal,2
+Ska Punk,"Third Wave Ska,Alternative Rock","1,1"
+Samba-rock,"MPB,Funk","1,1"
+Gothic Metal,"Doom Metal,Atmospheric Sludge Metal,Symphonic Black Metal,Death Doom Metal","2,1,1,1"
+Microsound,Glitch,1
+Grindcore,"Avant-Garde Jazz,Powerviolence,Noise","1,1,1"
+Tishoumaren,Psychedelic Rock,1
+Country,"Americana,Singer-Songwriter,Contemporary Folk","1,1,1"
+Ambient Dub,,
+Rap Rock,"Nu Metal,Experimental Hip Hop","2,1"
+Zolo,"Progressive Rock,Art Punk,Experimental Rock","2,2,1"
+City Pop,"Jazz Pop,New Music","1,1"
+Smooth Soul,"Sophisti-Pop,Southern Soul,Alternative R&B","2,1,1"
+Jazz Pop,Vocal Jazz,1
+Hex D,"Cloud Rap,Electropop","1,1"
+Pop Reggae,Pop,1
+Christian Rock,Singer-Songwriter,1
+Jungle,"Breakcore,Dark Ambient","1,1"
+Vocal Surf,"Pop Rock,Sunshine Pop,Surf Rock","1,1,1"
+Dungeon Synth,Ambient,1
+Paisley Underground,Jangle Pop,1
+Future Funk,,
+Latin Rock,"Jazz-Rock,Pop Rock","1,1"
+Crust Punk,Sludge Metal,1
+Goregrind,,
+Balearic Beat,,
+Girl Group,Brill Building,1
+Brill Building,"Girl Group,Singer-Songwriter,Pop,Christmas Music,Girl Group","1,1,1,1,1"
+Rockin Opposition,Canterbury Scene,1
+Samba,,
+Space Ambient,"Progressive Electronic,Berlin School","1,1"
+Glam Punk,"Art Pop,Art Rock","1,1"
+Musical Parody,"Comedy Rock,Satire","1,1"
+Cowpunk,"Folk Punk,Country Rock","1,1"
+Surf Rock,Vocal Surf,1
+Melodic Metalcore,Progressive Metal,1
+Depressive Black Metal,Atmospheric Black Metal,1
+Country Soul,"Alt-Country,Progressive Country","1,1"
+Progressive Country,"Country Soul,Alt-Country","1,1"
+Tropicália,Psychedelic Rock,1
+Chanson,"French Pop,Chamber Folk","1,1"
+Minimal Synth,Minimal Wave,1
+Comedy Rap,"Trap,Novelty","1,1"
+Novelty,"Comedy Rap,Trap","1,1"
+Riot Grrrl,Dance-Punk,1
+Trap Metal,East Coast Hip Hop,1
+Free Folk,"Drone,Ritual Ambient,Avant-Folk,Progressive Folk","2,1,1,1"
+Ritual Ambient,"Drone,Free Folk","1,1"
+Acid Jazz,"Funk,Video Game Music,Lounge,Jazz-Funk","2,1,1,1"
+Vocal Surf,"Surf Rock,Pop Rock","2,1"
+Surf Rock,"Vocal Surf,Pop Rock","2,1"
+Teen Pop,Dance-Pop,2
+Musical Parody,"Experimental Rock,Satire","1,1"
+Chamber Music,"Modern Classical,Post-Minimalism","1,1"
+Crossover Thrash,Hardcore Punk,1
+Soundtracks,"Indie Pop,Pop Rock","1,1"
+Post-Grunge,"Hard Rock,Alternative Rock,Grunge,Pop Rock","3,2,1,1"
+Ambient House,Microhouse,1
+P-Funk,Funk Rock,1
+Celtic New Age,,
+Outlaw Country,,
+Flamenconuevo,,
+Death'n'Roll,,
+Orchestral,"Modern Classical,Film Score,Cinematic Classical,Modern Classical","1,3,2,1"
+Noise,"Drone,Electronic,Sound Collage,Turntable Music,Dark Ambient,Powerviolence,Grindcore,Experimental Rock,Drone,Noise Rock,Power Noise","1,1,1,1,1,1,1,1,1,1,1"
+Spirituals,Avant-Garde Metal,1
+Beat Music,"Pop Rock,Rock & Roll","1,1"
+Rock & Roll,"Beat Music,Pop Rock,Garage Rock,Hard Rock,Proto-Punk,Rockabilly","1,1,1,1,1,1"
+Deathcore,,
+USPower Metal,"Heavy Metal,Progressive Metal,Heavy Metal,Power Metal","4,1,2,1"
+Melodic Black Metal,Death Doom Metal,1
+Chamber Music,"Minimalism,Avant-Garde Metal,Black Metal,Opera,Post-Minimalism","1,1,1,1,1"
+Outsider House,,
+Dance-Punk,"Indie Rock,Alternative Dance","1,1"
+Rockabilly,"Country,Rock & Roll","1,1"
+Symphony,Modern Classical,1
+Nuevacanciónlatinoamericana,,
+Opera,"Avant-Garde Metal,Black Metal,Chamber Music","1,1,1"
+Latin Alternative,,
+Tape Music,"Ambient,Drone","1,1"
+Electro-Disco,,
+Melodic Metalcore,Progressive Metal,1
+Mandopop,Dream Pop,1
+Melodic Hardcore,Post-Hardcore,1
+Indeterminacy,Minimalism,1
+Neoclassical Metal,Progressive Metal,1
+AOR,Pop Rock,1
+Traditional Doom Metal,"Heavy Metal,Doom Metal","1,1"
+Powerviolence,"Grindcore,Noise","1,1"
+Purple Sound,"Wonky,Future Bass","1,1"
+Neue Deutsche Welle,"EBM,Synth Punk","1,1"
+EBM,"Neue Deutsche Welle,Synth Punk","1,1"
+Electroclash,"Electropop,Synthpop,Electro-Industrial,New Rave,Alternative Dance","2,1,1,1,1"
+Riot Grrrl,Indie Rock,1
+Progressive House,,
+Atmospheric Sludge Metal,"Blackgaze,Post-Metal","1,1"
+Death Doom Metal,Death Metal,1
+Spoken Word,"Spaghetti Western,Garage Rock","1,1"
+Baroque Music,,
+Rockabilly,Rock & Roll,1
+Free Jazz,"Spiritual Jazz,Free Improvisation,Modern Creative,Avant-Garde Jazz","1,1,1,1"
+Techno,"IDM,Breakbeat","1,1"
+Atmospheric Drumand Bass,IDM,1
+Future Bass,"Wonky,Glitch Pop","1,1"
+Reggaetón,,
+Post-Minimalism,"Chamber Music,Modern Classical","1,1"
+Experimental Big Band,,
+Dark Cabaret,Experimental Rock,1
+Funktronica,"Neo-Soul,Nu Jazz","1,1"
+Acid House,Hardcore Breaks,1
+Lounge,"Video Game Music,Acid Jazz,Jazz-Funk","1,1,1"
+Anarcho-Punk,"Hardcore Punk,Deathrock","1,1"
+Cinematic Classical,"Film Score,Orchestral,Modern Classical","4,2,2"
+Europop,"Pop,Euro-Disco","1,1"
+Drumand Bass,,
+Trance Metal,Alternative Metal,1
+Mashup,"Pop Rock,Psychedelic Rock","1,1"
+Dark Folk,"Singer-Songwriter,Gothic Country","1,1"
+Noisecore,"Noise Rock,Experimental Rock","1,1"
+Acid Rock,Psychedelic Rock,2
+Doo-Wop,,
+Video Game Music,"Ambient,Electronic","1,1"
+New Music,"City Pop,Jazz Pop","1,1"
+Drumand Bass,Drilland Bass,1
+Bulgarian Folk Music,"Polyphonic Chant,White Voice","1,1"
+Polyphonic Chant,"Bulgarian Folk Music,White Voice","1,1"
+White Voice,"Bulgarian Folk Music,Polyphonic Chant","1,1"
+Picopop,"Video Game Music,Shibuya-kei","1,1"
+Viking Metal,"Black Metal,Folk Metal","1,1"
+Deathrock,"Anarcho-Punk,Hardcore Punk","1,1"
+Futurepop,Synthpop,1
+Power Noise,Noise,1
+Progressive Breaks,Future Garage,1
+Rhythm & Blues,"Soul,Soul Blues","1,1"
+Nyahbinghi,,
+Yé-yé,,
+Synthwave,"Film Score,Ambient,Darksynth,Horror Synth","1,1,1,1"
+Euro-Disco,Europop,1
+Girl Group,"Christmas Music,Brill Building","1,1"
+Chamber Jazz,Jazzmanouche,1
+Jazzmanouche,Chamber Jazz,1
+Country Pop,Baroque Pop,1
+War Metal,,
+Hardcore Breaks,Acid House,1
+Melodic Death Metal,Progressive Metal,1
+Country Soul,"Soul,Blue-Eyed Soul","1,1"
+Folk Baroque,British Folk Rock,1
+Neoclassical New Age,Chamber Folk,1
+Tribal Ambient,,
+Romanticism,,
+Free Improvisation,"Modern Creative,Free Jazz","1,1"
+Modern Creative,"Free Improvisation,Free Jazz","1,1"
+Power Electronics,Drone Metal,1
+Folk Baroque,"Singer-Songwriter,Contemporary Folk","1,1"
+J-Pop,"Contemporary R&B,Electropop,Dance-Pop","1,1,1"
+Brostep,Nu Metal,1
+Ghazal,Chamber Folk,1
+Soul Blues,Blues,1
+Blues,Soul Blues,1
+Coldwave,Synthpop,1
+Ratchet Music,"Gangsta Rap,West Coast Hip Hop","1,1"
+Darksynth,"Horror Synth,Synthwave","1,1"
+Horror Synth,"Darksynth,Synthwave","1,1"

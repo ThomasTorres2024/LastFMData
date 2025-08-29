@@ -1,0 +1,38 @@
+body {
+  background-color: black;
+}
+
+#top_text{
+    color : white;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+
+}
+
+#indicator_text{
+    color : white;
+    font-size: 12px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+#lastfm_name_form{
+    text-align: center;
+    min-height: 50px;
+    max-height: 200px;
+
+
+}
+
+div {
+  display: flex;
+  justify-content: center;
+}
+
+#img_chart{
+    display: block;
+    margin: auto;
+    width: 815px;
+    height: 555px; 
+}

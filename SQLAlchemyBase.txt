@@ -1,0 +1,32 @@
+import sqlalchemy as sa 
+from sqlalchemy.orm import Mapped,mapped_column,sessionmaker,declarative_base
+
+Base = declarative_base()
+
+"""Object class used for base represents a song and its relevant feels"""
+class User(Base):
+    __tablename__ = "users"
+
+    id: Mapped[int] = mapped_column(primary_key=True,index=True,unique=True)
+    album_name : Mapped[str]
+    artist_name : Mapped[str]
+    genre_tags : Mapped[str]
+
+    def __repr__(self) -> str:
+        return f"<User(id={self.id}, username={self.username}, email={self.email})>"
+
+class SQLAlchemyBase:
+
+    """"""
+    def __init__(self,ENGINE_LINK_STR : str):
+
+        #for now the link str should be the following:
+        self.ENGINE_LINK_STR=ENGINE_LINK_STR
+        self.ENGINE_LINK_STR="sqlite:///:memory:"
+
+        #create link to base and connect to it 
+        self.db = sa.create_engine("sqlite:///:memory:")
+        self.Session = sessionmaker(bind=self.db)
+
+        #for more info we can add the following line below, its useful for debugging 
+        """engine = sa.create_engine("sqlite:///:memory:",echo=True)"""
